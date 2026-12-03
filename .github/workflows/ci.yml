@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      # Engine, XSS, CLI and repo tests. No install step: there are no dependencies.
+      - run: npm test
+      - name: Validate and render every example with the CLI
+        run: |
+          for f in examples/*.json examples/*.ged; do
+            node cli/familytree-md.mjs validate "$f"
+            node cli/familytree-md.mjs render "$f" --out "$RUNNER_TEMP/$(basename "${f%.*}").html"
+            node cli/familytree-md.mjs render "$f" --web --out "$RUNNER_TEMP/$(basename "${f%.*}")-web.html"
+          done
+          node cli/familytree-md.mjs preview examples/harrow-remarriages.json --out "$RUNNER_TEMP/previews.html"
+          node cli/familytree-md.mjs convert examples/tamm.ged --out "$RUNNER_TEMP/tamm.json"
+
+  repo-check:
+    name: Repo check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Manifests, versions, layout, skill links, site links, npm pack contents.
+      - run: npm run check
+      - name: Show what npm would publish
+        run: npm pack --dry-run

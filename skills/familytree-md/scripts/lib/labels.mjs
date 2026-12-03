@@ -1,0 +1,107 @@
+// Fixed words on the chart, per language. A document can override any of them
+// with its "labels" object. Unknown languages fall back to English.
+
+const EN = {
+  descendant: 'Descendants of',
+  ancestor: 'Ancestors of',
+  fan: 'Ancestors of',
+  group: 'Family group sheet',
+  born: 'b.',
+  died: 'd.',
+  married: 'm.',
+  living: 'Living',
+  unknown: 'Unknown',
+  partnerUnknown: 'Partner unknown',
+  adopted: 'adopted',
+  partner: 'Partner',
+  father: 'Father',
+  mother: 'Mother',
+  parents: 'Parents',
+  children: 'Children',
+  birth: 'Born',
+  death: 'Died',
+  marriage: 'Married',
+  divorced: 'Divorced',
+  otherPartners: 'Other partners',
+  notes: 'Notes',
+  sex: 'Sex',
+  name: 'Name',
+  legendAdopted: 'Dashed line: adopted',
+  legendDup: 'Dashed box: also shown elsewhere',
+  legendFamilies: 'Numbers match each partner',
+  legendPrivacy: 'Dates and places hidden for living people',
+  generations: 'generations',
+};
+
+const PT = {
+  descendant: 'Descendentes de',
+  ancestor: 'Antepassados de',
+  fan: 'Antepassados de',
+  group: 'Ficha de família',
+  born: 'n.',
+  died: 'f.',
+  married: 'c.',
+  living: 'Vivo',
+  unknown: 'Desconhecido',
+  partnerUnknown: 'Cônjuge desconhecido',
+  adopted: 'adotado',
+  partner: 'Cônjuge',
+  father: 'Pai',
+  mother: 'Mãe',
+  parents: 'Pais',
+  children: 'Filhos',
+  birth: 'Nascimento',
+  death: 'Falecimento',
+  marriage: 'Casamento',
+  divorced: 'Divórcio',
+  otherPartners: 'Outros cônjuges',
+  notes: 'Notas',
+  sex: 'Sexo',
+  name: 'Nome',
+  legendAdopted: 'Linha tracejada: adoção',
+  legendDup: 'Caixa tracejada: aparece noutro ponto',
+  legendFamilies: 'Os números indicam cada cônjuge',
+  legendPrivacy: 'Datas e locais ocultos para pessoas vivas',
+  generations: 'gerações',
+};
+
+const AR = {
+  descendant: 'ذرية',
+  ancestor: 'أسلاف',
+  fan: 'أسلاف',
+  group: 'بطاقة العائلة',
+  born: 'وُلد',
+  died: 'تُوفي',
+  married: 'تزوج',
+  living: 'على قيد الحياة',
+  unknown: 'غير معروف',
+  partnerUnknown: 'الزوج غير معروف',
+  adopted: 'بالتبني',
+  partner: 'الزوج',
+  father: 'الأب',
+  mother: 'الأم',
+  parents: 'الوالدان',
+  children: 'الأبناء',
+  birth: 'الولادة',
+  death: 'الوفاة',
+  marriage: 'الزواج',
+  divorced: 'الطلاق',
+  otherPartners: 'أزواج آخرون',
+  notes: 'ملاحظات',
+  sex: 'الجنس',
+  name: 'الاسم',
+  legendAdopted: 'الخط المتقطع: تبنٍّ',
+  legendDup: 'الإطار المتقطع: يظهر في موضع آخر',
+  legendFamilies: 'الأرقام تشير إلى كل زواج',
+  legendPrivacy: 'أُخفيت التواريخ والأماكن للأحياء',
+  generations: 'أجيال',
+};
+
+const SETS = { en: EN, pt: PT, ar: AR };
+export const LABEL_KEYS = Object.keys(EN);
+
+/** The label set for a language tag, with the document's overrides on top. */
+export function labelsFor(lang, overrides = {}) {
+  const base = SETS[String(lang || 'en').toLowerCase().split('-')[0]] || EN;
+  return { ...EN, ...base, ...(overrides || {}) };
+}

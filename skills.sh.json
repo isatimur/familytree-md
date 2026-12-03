@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Family tree",
+      "description": "Tell your agent about your family, get a family tree chart to print, frame or share.",
+      "skills": ["familytree-md"]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="web" data-mode="web">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calloway family group sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+Arabic:wght@400;600&amp;display=swap">
+<style>
+@page{size:297mm 420mm;margin:0}
+:root{--w:297mm;--h:420mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e5e1;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px}
+.sheet{width:min(100%,var(--w));flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 50px rgba(0,0,0,.18)}
+.sheet svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px;width:min(100%,1500px);align-items:start}
+.grid .sheet{width:100%}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;margin-top:12px;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  body{display:block;background:none;padding:0;min-height:0}
+  .sheet{width:var(--w);height:var(--h);box-shadow:none}
+  .sheet svg{width:var(--w);height:var(--h)}
+}
+
+html.web,html.web body{height:100%;overflow:hidden;background:#24262b}
+.web .vp{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.web .vp.drag{cursor:grabbing}
+.web .stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.web .stage svg{display:block}
+.web .ui{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;padding:6px;border-radius:12px;background:rgba(20,21,24,.88);box-shadow:0 8px 30px rgba(0,0,0,.35);font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:5;max-width:calc(100vw - 20px)}
+.web .ui input{width:min(200px,38vw);height:36px;border:0;border-radius:8px;padding:0 12px;background:#fff;color:#111;font:inherit}
+.web .ui button{height:36px;min-width:40px;border:0;border-radius:8px;background:#3a3d44;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.web .ui button:hover{background:#4a4e57}
+.web .ui :focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+.web .hit{filter:drop-shadow(0 0 2.2px #ff2d55) drop-shadow(0 0 5px #ff2d55)}
+@media print{html.web,html.web body{height:auto;overflow:visible;background:none}.web .vp{position:static;overflow:visible}.web .stage{position:static;transform:none!important;box-shadow:none}.web .ui{display:none}}
+
+
+.theme-minimal .paper{fill:#ffffff}
+.theme-minimal .frame .crop{fill:none;stroke:#101114}
+.theme-minimal .frame .accent{fill:#1f3cff}
+.theme-minimal .t-title{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:800;letter-spacing:-.025em;fill:#101114}
+.theme-minimal .t-sub{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:400;letter-spacing:.01em;fill:#1f3cff}
+.theme-minimal .t-legend{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#8b919b}
+.theme-minimal .t-foot{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#101114}
+.theme-minimal .edge{fill:none;stroke:#9aa0ab;stroke-width:.28}
+.theme-minimal .e-marriage{stroke:#101114;stroke-width:.4}
+.theme-minimal .e-adopted{stroke-dasharray:1.4 1.1}
+.theme-minimal .box{fill:#fff;stroke:#c5c9d1;stroke-width:.3}
+.theme-minimal .tick{fill:#8b919b}
+.theme-minimal .sex-m .tick{fill:#101114}
+.theme-minimal .sex-f .tick{fill:#1f3cff}
+.theme-minimal .gen-1 .box{fill:#101114;stroke:#101114}
+.theme-minimal .gen-1 .t-name{fill:#fff}
+.theme-minimal .gen-1 .t-life,.theme-minimal .gen-1 .t-place{fill:#c9ccd4}
+.theme-minimal .gen-1 .tick{fill:#1f3cff}
+.theme-minimal .role-ref .box{stroke-dasharray:1.4 1.1;stroke:#8b919b}
+.theme-minimal .role-unknown .box{fill:none;stroke-dasharray:1 1.3}
+.theme-minimal .role-unknown .tick{display:none}
+.theme-minimal .role-unknown .t-name{fill:#8b919b}
+.theme-minimal .t-name{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:600;letter-spacing:-.005em;fill:#101114}
+.theme-minimal .t-life{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:400;fill:#4a4f58}
+.theme-minimal .t-place{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;fill:#8b919b}
+.theme-minimal .t-more{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#1f3cff}
+.theme-minimal .mlabel{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#1f3cff;paint-order:stroke;stroke:#fff;stroke-width:1;stroke-linejoin:round}
+.theme-minimal .badge circle{fill:#1f3cff}
+.theme-minimal .badge-n{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;fill:#fff}
+.theme-minimal .wedge{fill:#fff;stroke:#b9bec7;stroke-width:.25}
+.theme-minimal .gen-2 .wedge{fill:#e9edff}
+.theme-minimal .gen-3 .wedge{fill:#f1f3ff}
+.theme-minimal .gen-4 .wedge{fill:#f7f8ff}
+.theme-minimal .sector.role-unknown .wedge{fill:none;stroke-dasharray:1 1.2}
+.theme-minimal .sector.adopted .wedge{stroke-dasharray:2 1}
+.theme-minimal .fan-name{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:600;letter-spacing:-.005em;fill:#101114}
+.theme-minimal .fan-life{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#4a4f58}
+.theme-minimal .disc{fill:#101114}
+.theme-minimal .fan-root-name{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:700;fill:#fff}
+.theme-minimal .fan-root-life{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#c9ccd4}
+.theme-minimal .g-head{fill:#101114}
+.theme-minimal .g-role{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;letter-spacing:.14em;fill:#fff}
+.theme-minimal .g-panel{fill:#fff;stroke:#c5c9d1;stroke-width:.3}
+.theme-minimal .g-name{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:800;letter-spacing:-.02em;fill:#101114}
+.theme-minimal .g-label{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#8b919b}
+.theme-minimal .g-value{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:500;fill:#101114}
+.theme-minimal .g-hair{stroke:#c5c9d1;stroke-width:.22}
+.theme-minimal .g-strip{fill:#1f3cff}
+.theme-minimal .g-strip-text{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#fff}
+.theme-minimal .g-role-dark{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;letter-spacing:.14em;fill:#1f3cff}
+.theme-minimal .g-th{fill:#f1f2f5}
+.theme-minimal .g-thtext{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;letter-spacing:.08em;fill:#4a4f58}
+.theme-minimal .g-zebra{fill:#f7f8fa}
+.theme-minimal .g-num{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#1f3cff}
+.theme-minimal .g-cname{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:700;fill:#101114}
+.theme-minimal .g-sex{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;fill:#8b919b}
+.theme-minimal .g-cell{font-family:"IBM Plex Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#101114}
+.theme-minimal .g-cell-sub{font-family:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;fill:#8b919b}
+.theme-minimal .g-body{fill:none}
+.theme-minimal .g-rule{stroke:#101114;stroke-width:.5}
+
+</style>
+</head>
+<body>
+<div class="vp" id="vp"><div class="stage" id="stage"><svg xmlns="http://www.w3.org/2000/svg" class="ft theme-minimal layout-group" viewBox="0 0 297 420" width="297mm" height="420mm" role="img" aria-labelledby="ft0-t" data-min-pt="10.2" data-scale="1.29" data-shown="9" data-layout="group" data-orientation="portrait">
+<title id="ft0-t">Calloway family group sheet</title>
+<defs></defs>
+<rect class="paper" width="297" height="420"/>
+<g class="frame"><path class="crop" d="M17.68 11.31H11.31V17.68M279.32 11.31H285.69V17.68M17.68 408.69H11.31V402.32M279.32 408.69H285.69V402.32" style="stroke-width:0.35px"/><rect class="accent" x="19.8" y="19.8" width="12.73" height="1.98"/></g>
+<g class="head"><text x="22.63" y="39" class="t-title" font-size="16.26" text-anchor="start">Calloway family group sheet</text></g>
+<g class="chart" transform="translate(19.8 47.91) scale(1.29)">
+<rect class="g-body" x="0" y="77.6" width="200" height="84"/>
+<rect class="g-head" x="0" y="0" width="97" height="7"/>
+<rect class="g-panel" x="0" y="7" width="97" height="48.6"/>
+<rect class="g-head" x="103" y="0" width="97" height="7"/>
+<rect class="g-panel" x="103" y="7" width="97" height="48.6"/>
+<rect class="g-strip" x="0" y="58.6" width="200" height="9"/>
+<rect class="g-th" x="0" y="77.6" width="200" height="7"/>
+<rect class="g-zebra" x="0" y="95.6" width="200" height="11"/>
+<rect class="g-zebra" x="0" y="117.6" width="200" height="11"/>
+<rect class="g-zebra" x="0" y="139.6" width="200" height="11"/>
+<line class="g-hair" x1="3" y1="19" x2="94" y2="19"/>
+<line class="g-hair" x1="3" y1="25.6" x2="94" y2="25.6"/>
+<line class="g-hair" x1="3" y1="32.2" x2="94" y2="32.2"/>
+<line class="g-hair" x1="106" y1="19" x2="197" y2="19"/>
+<line class="g-hair" x1="106" y1="25.6" x2="197" y2="25.6"/>
+<line class="g-hair" x1="106" y1="32.2" x2="197" y2="32.2"/>
+<line class="g-hair" x1="106" y1="42.4" x2="197" y2="42.4"/>
+<line class="g-hair" x1="0" y1="95.6" x2="200" y2="95.6"/>
+<line class="g-hair" x1="0" y1="106.6" x2="200" y2="106.6"/>
+<line class="g-hair" x1="0" y1="117.6" x2="200" y2="117.6"/>
+<line class="g-hair" x1="0" y1="128.6" x2="200" y2="128.6"/>
+<line class="g-hair" x1="0" y1="139.6" x2="200" y2="139.6"/>
+<line class="g-hair" x1="0" y1="150.6" x2="200" y2="150.6"/>
+<line class="g-hair" x1="0" y1="161.6" x2="200" y2="161.6"/>
+<line class="g-rule" x1="0" y1="161.6" x2="200" y2="161.6"/>
+<text x="3" y="4.6" class="g-role" font-size="3" text-anchor="start">FATHER</text>
+<text x="3" y="15.2" class="g-name" font-size="5.6" text-anchor="start">William Calloway</text>
+<text x="3" y="23.4" class="g-label" font-size="2.8" text-anchor="start">Born</text>
+<text x="36" y="23.4" class="g-value" font-size="3.3" text-anchor="start">12 Mar 1926 · Dunmore, Ireland</text>
+<text x="3" y="30" class="g-label" font-size="2.8" text-anchor="start">Died</text>
+<text x="36" y="30" class="g-value" font-size="3.3" text-anchor="start">3 Nov 2004</text>
+<text x="3" y="36.6" class="g-label" font-size="2.8" text-anchor="start">Parents</text>
+<text x="36" y="36.6" class="g-value" font-size="3.04" text-anchor="start">Thomas Calloway &amp; Nora Brennan</text>
+<text x="106" y="4.6" class="g-role" font-size="3" text-anchor="start">MOTHER</text>
+<text x="106" y="15.2" class="g-name" font-size="5.6" text-anchor="start">Harriet Pell</text>
+<text x="106" y="23.4" class="g-label" font-size="2.8" text-anchor="start">Born</text>
+<text x="139" y="23.4" class="g-value" font-size="3.3" text-anchor="start">about 1929 · Brighton, England</text>
+<text x="106" y="30" class="g-label" font-size="2.8" text-anchor="start">Died</text>
+<text x="139" y="30" class="g-value" font-size="3.3" text-anchor="start">17 Jan 2011</text>
+<text x="106" y="36.6" class="g-label" font-size="2.8" text-anchor="start">Parents</text>
+<text x="139" y="36.6" class="g-value" font-size="3.3" text-anchor="start">Albert Pell &amp; Edith Wren</text>
+<text x="106" y="46.8" class="g-label" font-size="2.8" text-anchor="start">Other partners</text>
+<text x="139" y="46.8" class="g-value" font-size="3.3" text-anchor="start">Samuel Gray (m. 1947)</text>
+<text x="100" y="64.5" class="g-strip-text" font-size="3.6" text-anchor="middle">Married: 4 Jun 1950 · Brighton, England</text>
+<text x="0" y="75.6" class="g-role-dark" font-size="3.1" text-anchor="start">CHILDREN (7)</text>
+<text x="4" y="82.3" class="g-thtext" font-size="2.9" text-anchor="middle">#</text>
+<text x="10.5" y="82.3" class="g-thtext" font-size="2.9" text-anchor="start">Name</text>
+<text x="64.5" y="82.3" class="g-thtext" font-size="2.9" text-anchor="start">Born</text>
+<text x="110.5" y="82.3" class="g-thtext" font-size="2.9" text-anchor="start">Died</text>
+<text x="156.5" y="82.3" class="g-thtext" font-size="2.9" text-anchor="start">Notes</text>
+<text x="4" y="91.2" class="g-num" font-size="3.4" text-anchor="middle">1</text>
+<text x="10.5" y="89.6" class="g-cname" font-size="3.9" text-anchor="start">Dorothy Calloway</text>
+<text x="10.5" y="93.2" class="g-sex" font-size="2.9" text-anchor="start">♀</text>
+<text x="64.5" y="89.5" class="g-cell" font-size="3.3" text-anchor="start">8 Jun 1951</text>
+<text x="64.5" y="93.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Brighton, England</text>
+<text x="110.5" y="89.5" class="g-cell" font-size="3.3" text-anchor="start">2 Aug 2020</text>
+<text x="156.5" y="89.5" class="g-cell" font-size="2.9" text-anchor="start">m. Frank Dyer</text>
+<text x="4" y="102.2" class="g-num" font-size="3.4" text-anchor="middle">2</text>
+<text x="10.5" y="100.6" class="g-cname" font-size="3.9" text-anchor="start">Robert Calloway</text>
+<text x="10.5" y="104.2" class="g-sex" font-size="2.9" text-anchor="start">♂</text>
+<text x="64.5" y="100.5" class="g-cell" font-size="3.3" text-anchor="start">19 Feb 1953</text>
+<text x="64.5" y="104.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Brighton, England</text>
+<text x="156.5" y="100.5" class="g-cell" font-size="2.9" text-anchor="start">m. Linda Ford</text>
+<text x="4" y="113.2" class="g-num" font-size="3.4" text-anchor="middle">3</text>
+<text x="10.5" y="111.6" class="g-cname" font-size="3.9" text-anchor="start">Eileen Calloway</text>
+<text x="10.5" y="115.2" class="g-sex" font-size="2.9" text-anchor="start">♀</text>
+<text x="64.5" y="111.5" class="g-cell" font-size="3.3" text-anchor="start">1955</text>
+<text x="64.5" y="115.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Brighton, England</text>
+<text x="156.5" y="111.5" class="g-cell" font-size="2.9" text-anchor="start">m. Keith Marsh</text>
+<text x="4" y="124.2" class="g-num" font-size="3.4" text-anchor="middle">4</text>
+<text x="10.5" y="122.6" class="g-cname" font-size="3.9" text-anchor="start">Michael Calloway</text>
+<text x="10.5" y="126.2" class="g-sex" font-size="2.9" text-anchor="start">♂</text>
+<text x="64.5" y="122.5" class="g-cell" font-size="3.3" text-anchor="start">30 Sep 1957</text>
+<text x="64.5" y="126.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Leeds, England</text>
+<text x="4" y="135.2" class="g-num" font-size="3.4" text-anchor="middle">5</text>
+<text x="10.5" y="133.6" class="g-cname" font-size="3.9" text-anchor="start">Patrick Calloway</text>
+<text x="10.5" y="137.2" class="g-sex" font-size="2.9" text-anchor="start">♂</text>
+<text x="64.5" y="133.5" class="g-cell" font-size="3.3" text-anchor="start">1960</text>
+<text x="64.5" y="137.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Leeds, England</text>
+<text x="110.5" y="133.5" class="g-cell" font-size="3.3" text-anchor="start">1961</text>
+<text x="156.5" y="133.5" class="g-cell" font-size="2.9" text-anchor="start">Died in infancy</text>
+<text x="4" y="146.2" class="g-num" font-size="3.4" text-anchor="middle">6</text>
+<text x="10.5" y="144.6" class="g-cname" font-size="3.9" text-anchor="start">Anne Calloway</text>
+<text x="10.5" y="148.2" class="g-sex" font-size="2.9" text-anchor="start">♀</text>
+<text x="64.5" y="144.5" class="g-cell" font-size="3.3" text-anchor="start">1962</text>
+<text x="64.5" y="148.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Leeds, England</text>
+<text x="156.5" y="144.5" class="g-cell" font-size="2.9" text-anchor="start">adopted</text>
+<text x="4" y="157.2" class="g-num" font-size="3.4" text-anchor="middle">7</text>
+<text x="10.5" y="155.6" class="g-cname" font-size="3.9" text-anchor="start">Joseph Calloway</text>
+<text x="10.5" y="159.2" class="g-sex" font-size="2.9" text-anchor="start">♂</text>
+<text x="64.5" y="155.5" class="g-cell" font-size="3.3" text-anchor="start">1965</text>
+<text x="64.5" y="159.1" class="g-cell-sub" font-size="2.8" text-anchor="start">Leeds, England</text>
+</g>
+<g class="foot"><text x="22.63" y="398.79" class="t-foot" font-size="4.67" text-anchor="start">Compiled for the family archive</text></g>
+</svg></div></div>
+<div class="ui" role="toolbar" aria-label="Chart controls"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><button type="button" data-act="out" aria-label="Zoom out">&minus;</button><button type="button" data-act="fit" aria-label="Fit chart to window">Fit</button><button type="button" data-act="in" aria-label="Zoom in">+</button></div>
+<script>(function(){
+var vp=document.getElementById('vp'),st=document.getElementById('stage'),q=document.getElementById('q');
+var s=1,x=0,y=0,lo=0.1,hi=10,pts={},last=null;
+function apply(){st.style.transform='translate('+x+'px,'+y+'px) scale('+s+')';}
+function fit(){var r=vp.getBoundingClientRect(),w=st.offsetWidth,h=st.offsetHeight;s=Math.min(r.width/w,r.height/h)*0.96;lo=s*0.5;hi=Math.max(8,s*12);x=(r.width-w*s)/2;y=(r.height-h*s)/2;apply();}
+function zoomAt(cx,cy,f){var n=Math.min(hi,Math.max(lo,s*f));f=n/s;x=cx-(cx-x)*f;y=cy-(cy-y)*f;s=n;apply();}
+function centre(f){var r=vp.getBoundingClientRect();zoomAt(r.width/2,r.height/2,f);}
+vp.addEventListener('wheel',function(e){e.preventDefault();var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.ctrlKey?0.01:0.0016)));},{passive:false});
+vp.addEventListener('pointerdown',function(e){if(e.target.closest('.ui'))return;vp.setPointerCapture(e.pointerId);pts[e.pointerId]={x:e.clientX,y:e.clientY};vp.classList.add('drag');last=null;});
+vp.addEventListener('pointermove',function(e){var p=pts[e.pointerId];if(!p)return;var ids=Object.keys(pts);
+if(ids.length===1){x+=e.clientX-p.x;y+=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;apply();}
+else if(ids.length===2){var o=pts[ids[0]===String(e.pointerId)?ids[1]:ids[0]];var d0=Math.hypot(p.x-o.x,p.y-o.y);p.x=e.clientX;p.y=e.clientY;var d1=Math.hypot(p.x-o.x,p.y-o.y);if(d0>0){var r=vp.getBoundingClientRect();zoomAt((p.x+o.x)/2-r.left,(p.y+o.y)/2-r.top,d1/d0);}}});
+function up(e){delete pts[e.pointerId];if(!Object.keys(pts).length)vp.classList.remove('drag');}
+vp.addEventListener('pointerup',up);vp.addEventListener('pointercancel',up);
+vp.addEventListener('dblclick',function(e){var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,2);});
+document.querySelector('.ui').addEventListener('click',function(e){var a=e.target.getAttribute('data-act');if(a==='in')centre(1.4);else if(a==='out')centre(1/1.4);else if(a==='fit')fit();});
+addEventListener('keydown',function(e){if(e.target===q)return;var k=e.key;if(k==='+'||k==='=')centre(1.25);else if(k==='-')centre(0.8);else if(k==='0')fit();else if(k==='ArrowLeft')x+=60,apply();else if(k==='ArrowRight')x-=60,apply();else if(k==='ArrowUp')y+=60,apply();else if(k==='ArrowDown')y-=60,apply();});
+q.addEventListener('input',function(){var t=q.value.trim().toLowerCase(),hits=[];[].forEach.call(st.querySelectorAll('.hit'),function(n){n.classList.remove('hit');});
+if(!t)return;[].forEach.call(st.querySelectorAll('[data-name]'),function(n){if(n.getAttribute('data-name').toLowerCase().indexOf(t)>-1){n.classList.add('hit');hits.push(n);}});
+if(!hits.length)return;var a=hits[0].getBoundingClientRect(),b=st.getBoundingClientRect(),v=vp.getBoundingClientRect();var px=(a.left+a.width/2-b.left)/s,py=(a.top+a.height/2-b.top)/s;s=Math.min(hi,Math.max(s,lo*4));x=v.width/2-px*s;y=v.height/2-py*s;apply();});
+addEventListener('resize',fit);fit();
+})();</script>
+</body>
+</html>

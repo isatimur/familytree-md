@@ -1,0 +1,698 @@
+{
+  "title": "Släkten Lindqvist",
+  "lang": "sv",
+  "layout": "fan",
+  "theme": "folk",
+  "paper": "a2",
+  "root": "p1",
+  "generations": 6,
+  "footer": "Påhittad släkt för exemplet",
+  "people": [
+    {
+      "id": "p1",
+      "name": "Elsa Lindqvist",
+      "sex": "F",
+      "born": "1992",
+      "bornPlace": "Uppsala"
+    },
+    {
+      "id": "p2",
+      "name": "Karl Lindqvist",
+      "sex": "M",
+      "born": "1963",
+      "bornPlace": "Göteborg"
+    },
+    {
+      "id": "p3",
+      "name": "Elin Forsberg",
+      "sex": "F",
+      "born": "1965",
+      "bornPlace": "Malmö"
+    },
+    {
+      "id": "p4",
+      "name": "Olof Lindqvist",
+      "sex": "M",
+      "born": "1936",
+      "bornPlace": "Östersund",
+      "died": "2015"
+    },
+    {
+      "id": "p5",
+      "name": "Märta Wallin",
+      "sex": "F",
+      "born": "1938",
+      "bornPlace": "Umeå",
+      "died": "2022"
+    },
+    {
+      "id": "p6",
+      "name": "Axel Lindqvist",
+      "sex": "M",
+      "born": "1909",
+      "bornPlace": "Luleå",
+      "died": "1967"
+    },
+    {
+      "id": "p7",
+      "name": "Ingrid Sjöberg",
+      "sex": "F",
+      "born": "1911",
+      "bornPlace": "Sundsvall",
+      "died": "1974"
+    },
+    {
+      "id": "p8",
+      "name": "Anders Lindqvist",
+      "sex": "M",
+      "born": "1882",
+      "bornPlace": "Malmö",
+      "died": "1947"
+    },
+    {
+      "id": "p9",
+      "name": "Astrid Dahl",
+      "sex": "F",
+      "born": "1884",
+      "bornPlace": "Falun",
+      "died": "1954"
+    },
+    {
+      "id": "p10",
+      "name": "Karl Lindqvist",
+      "sex": "M",
+      "born": "1855",
+      "bornPlace": "Umeå",
+      "died": "1927"
+    },
+    {
+      "id": "p11",
+      "name": "Maria Hedlund",
+      "sex": "F",
+      "born": "1857",
+      "bornPlace": "Karlstad",
+      "died": "1934"
+    },
+    {
+      "id": "p12",
+      "name": "Johan Dahl",
+      "sex": "M",
+      "born": "1861",
+      "bornPlace": "Sundsvall",
+      "died": "1943"
+    },
+    {
+      "id": "p13",
+      "name": "Ingrid Berg",
+      "sex": "F",
+      "born": "1861",
+      "bornPlace": "Visby",
+      "died": "1920"
+    },
+    {
+      "id": "p14",
+      "name": "Erik Sjöberg",
+      "sex": "M",
+      "born": "1888",
+      "bornPlace": "Umeå",
+      "died": "1963"
+    },
+    {
+      "id": "p15",
+      "name": "Märta Strand",
+      "sex": "F",
+      "born": "1888",
+      "bornPlace": "Karlstad",
+      "died": "1968"
+    },
+    {
+      "id": "p16",
+      "name": "Olof Strand",
+      "sex": "M",
+      "born": "1860",
+      "bornPlace": "Karlstad",
+      "died": "1934"
+    },
+    {
+      "id": "p17",
+      "name": "Sofia Sjöberg",
+      "sex": "F",
+      "born": "1864",
+      "bornPlace": "Göteborg",
+      "died": "1943"
+    },
+    {
+      "id": "p18",
+      "name": "Sven Wallin",
+      "sex": "M",
+      "born": "1915",
+      "bornPlace": "Malmö",
+      "died": "1983"
+    },
+    {
+      "id": "p19",
+      "name": "Elin Nyström",
+      "sex": "F",
+      "born": "1915",
+      "bornPlace": "Falun",
+      "died": "1988"
+    },
+    {
+      "id": "p20",
+      "name": "Lars Wallin",
+      "sex": "M",
+      "born": "1885",
+      "bornPlace": "Sundsvall",
+      "died": "1970"
+    },
+    {
+      "id": "p21",
+      "name": "Karin Lund",
+      "sex": "F",
+      "born": "1887",
+      "bornPlace": "Visby",
+      "died": "1949"
+    },
+    {
+      "id": "p22",
+      "name": "Per Wallin",
+      "sex": "M",
+      "born": "1857",
+      "bornPlace": "Visby",
+      "died": "1941"
+    },
+    {
+      "id": "p23",
+      "name": "Signe Nyström",
+      "sex": "F",
+      "born": "1859",
+      "bornPlace": "Östersund",
+      "died": "1920"
+    },
+    {
+      "id": "p24",
+      "name": "Karl Nyström",
+      "sex": "M",
+      "born": "1887",
+      "bornPlace": "Falun",
+      "died": "1954"
+    },
+    {
+      "id": "p25",
+      "name": "Brita Wallin",
+      "sex": "F",
+      "born": "1891",
+      "bornPlace": "Uppsala",
+      "died": "1963"
+    },
+    {
+      "id": "p26",
+      "name": "Axel Nyström",
+      "sex": "M",
+      "born": "1860",
+      "bornPlace": "Göteborg",
+      "died": "1936"
+    },
+    {
+      "id": "p27",
+      "name": "Maria Forsberg",
+      "sex": "F",
+      "born": "1862",
+      "bornPlace": "Malmö",
+      "died": "1943"
+    },
+    {
+      "id": "p28",
+      "name": "Sven Wallin",
+      "sex": "M",
+      "born": "1857",
+      "bornPlace": "Östersund",
+      "died": "1915"
+    },
+    {
+      "id": "p29",
+      "name": "Ingrid Åberg",
+      "sex": "F",
+      "born": "1861",
+      "bornPlace": "Umeå",
+      "died": "1924"
+    },
+    {
+      "id": "p30",
+      "name": "Per Forsberg",
+      "sex": "M",
+      "born": "1942",
+      "bornPlace": "Luleå",
+      "died": "2003"
+    },
+    {
+      "id": "p31",
+      "name": "Karin Öhman",
+      "sex": "F",
+      "born": "1942",
+      "bornPlace": "Sundsvall",
+      "died": "2008"
+    },
+    {
+      "id": "p32",
+      "name": "Henrik Forsberg",
+      "sex": "M",
+      "born": "1912",
+      "bornPlace": "Umeå",
+      "died": "1990"
+    },
+    {
+      "id": "p33",
+      "name": "Sofia Ekström",
+      "sex": "F",
+      "born": "1914",
+      "bornPlace": "Karlstad",
+      "died": "1997"
+    },
+    {
+      "id": "p34",
+      "name": "Johan Forsberg",
+      "sex": "M",
+      "born": "1884",
+      "bornPlace": "Karlstad",
+      "died": "1961"
+    },
+    {
+      "id": "p35",
+      "name": "Kerstin Öhman",
+      "sex": "F",
+      "born": "1886",
+      "bornPlace": "Göteborg",
+      "died": "1968"
+    },
+    {
+      "id": "p36",
+      "name": "Anders Öhman",
+      "sex": "M",
+      "born": "1860",
+      "bornPlace": "Malmö",
+      "died": "1938"
+    },
+    {
+      "id": "p37",
+      "name": "Sofia Strand",
+      "sex": "F",
+      "born": "1860",
+      "bornPlace": "Falun",
+      "died": "1943"
+    },
+    {
+      "id": "p38",
+      "name": "Nils Ekström",
+      "sex": "M",
+      "born": "1885",
+      "bornPlace": "Visby",
+      "died": "1944"
+    },
+    {
+      "id": "p39",
+      "name": "Greta Hedlund",
+      "sex": "F",
+      "born": "1885",
+      "bornPlace": "Östersund",
+      "died": "1949"
+    },
+    {
+      "id": "p40",
+      "name": "Erik Ekström",
+      "sex": "M",
+      "born": "1857",
+      "bornPlace": "Umeå",
+      "died": "1917"
+    },
+    {
+      "id": "p41",
+      "name": "Signe Lund",
+      "sex": "F",
+      "born": "1859",
+      "bornPlace": "Karlstad",
+      "died": "1924"
+    },
+    {
+      "id": "p42",
+      "name": "Anders Öhman",
+      "sex": "M",
+      "born": "1914",
+      "bornPlace": "Sundsvall",
+      "died": "1974"
+    },
+    {
+      "id": "p43",
+      "name": "Signe Forsberg",
+      "sex": "F",
+      "born": "1918",
+      "bornPlace": "Visby",
+      "died": "1983"
+    },
+    {
+      "id": "p44",
+      "name": "Per Forsberg",
+      "sex": "M",
+      "born": "1884",
+      "bornPlace": "Göteborg",
+      "died": "1963"
+    },
+    {
+      "id": "p45",
+      "name": "Märta Holm",
+      "sex": "F",
+      "born": "1888",
+      "bornPlace": "Malmö",
+      "died": "1972"
+    },
+    {
+      "id": "p46",
+      "name": "Olof Holm",
+      "sex": "M",
+      "born": "1856",
+      "bornPlace": "Uppsala",
+      "died": "1938"
+    },
+    {
+      "id": "p47",
+      "name": "Sofia Holm",
+      "sex": "F",
+      "born": "1860",
+      "bornPlace": "Luleå",
+      "died": "1919"
+    },
+    {
+      "id": "x1",
+      "name": "Mats Lindqvist",
+      "sex": "M",
+      "born": "1982",
+      "bornPlace": "Göteborg"
+    },
+    {
+      "id": "x2",
+      "name": "Lena Lindqvist",
+      "sex": "F",
+      "born": "1985",
+      "bornPlace": "Göteborg"
+    },
+    {
+      "id": "x3",
+      "name": "Birgitta Ek",
+      "sex": "F",
+      "born": "1960",
+      "bornPlace": "Borås"
+    }
+  ],
+  "families": [
+    {
+      "id": "f1",
+      "partners": [
+        "p2",
+        "p3"
+      ],
+      "married": "1990",
+      "marriedPlace": "Göteborg",
+      "children": [
+        "p1"
+      ]
+    },
+    {
+      "id": "f2",
+      "partners": [
+        "p4",
+        "p5"
+      ],
+      "married": "1961",
+      "marriedPlace": "Östersund",
+      "children": [
+        "p2"
+      ]
+    },
+    {
+      "id": "f3",
+      "partners": [
+        "p6",
+        "p7"
+      ],
+      "married": "1934",
+      "marriedPlace": "Luleå",
+      "children": [
+        "p4"
+      ]
+    },
+    {
+      "id": "f4",
+      "partners": [
+        "p8",
+        "p9"
+      ],
+      "married": "1907",
+      "marriedPlace": "Malmö",
+      "children": [
+        "p6"
+      ]
+    },
+    {
+      "id": "f5",
+      "partners": [
+        "p10",
+        "p11"
+      ],
+      "married": "1880",
+      "marriedPlace": "Umeå",
+      "children": [
+        "p8"
+      ]
+    },
+    {
+      "id": "f6",
+      "partners": [
+        "p12",
+        "p13"
+      ],
+      "married": "1882",
+      "marriedPlace": "Sundsvall",
+      "children": [
+        "p9"
+      ]
+    },
+    {
+      "id": "f7",
+      "partners": [
+        "p14",
+        "p15"
+      ],
+      "married": "1909",
+      "marriedPlace": "Umeå",
+      "children": [
+        "p7"
+      ]
+    },
+    {
+      "id": "f8",
+      "partners": [
+        "p16",
+        "p17"
+      ],
+      "married": "1886",
+      "marriedPlace": "Karlstad",
+      "children": [
+        "p15"
+      ]
+    },
+    {
+      "id": "f9",
+      "partners": [
+        "p18",
+        "p19"
+      ],
+      "married": "1936",
+      "marriedPlace": "Malmö",
+      "adopted": [
+        "p5"
+      ]
+    },
+    {
+      "id": "f10",
+      "partners": [
+        "p20",
+        "p21"
+      ],
+      "married": "1913",
+      "marriedPlace": "Sundsvall",
+      "children": [
+        "p18"
+      ]
+    },
+    {
+      "id": "f11",
+      "partners": [
+        "p22",
+        "p23"
+      ],
+      "married": "1883",
+      "marriedPlace": "Visby",
+      "children": [
+        "p20"
+      ]
+    },
+    {
+      "id": "f12",
+      "partners": [
+        "p24",
+        "p25"
+      ],
+      "married": "1913",
+      "marriedPlace": "Falun",
+      "children": [
+        "p19"
+      ]
+    },
+    {
+      "id": "f13",
+      "partners": [
+        "p26",
+        "p27"
+      ],
+      "married": "1885",
+      "marriedPlace": "Göteborg",
+      "children": [
+        "p24"
+      ]
+    },
+    {
+      "id": "f14",
+      "partners": [
+        "p28",
+        "p29"
+      ],
+      "married": "1889",
+      "marriedPlace": "Östersund",
+      "children": [
+        "p25"
+      ]
+    },
+    {
+      "id": "f15",
+      "partners": [
+        "p30",
+        "p31"
+      ],
+      "married": "1963",
+      "marriedPlace": "Luleå",
+      "children": [
+        "p3"
+      ]
+    },
+    {
+      "id": "f16",
+      "partners": [
+        "p32",
+        "p33"
+      ],
+      "married": "1940",
+      "marriedPlace": "Umeå",
+      "children": [
+        "p30"
+      ]
+    },
+    {
+      "id": "f17",
+      "partners": [
+        "p34",
+        "p35"
+      ],
+      "married": "1910",
+      "marriedPlace": "Karlstad",
+      "children": [
+        "p32"
+      ]
+    },
+    {
+      "id": "f18",
+      "partners": [
+        "p36",
+        "p37"
+      ],
+      "married": "1884",
+      "marriedPlace": "Malmö",
+      "children": [
+        "p35"
+      ]
+    },
+    {
+      "id": "f19",
+      "partners": [
+        "p38",
+        "p39"
+      ],
+      "married": "1912",
+      "marriedPlace": "Visby",
+      "children": [
+        "p33"
+      ]
+    },
+    {
+      "id": "f20",
+      "partners": [
+        "p40",
+        "p41"
+      ],
+      "married": "1883",
+      "marriedPlace": "Umeå",
+      "children": [
+        "p38"
+      ]
+    },
+    {
+      "id": "f21",
+      "partners": [
+        "p42",
+        "p43"
+      ],
+      "married": "1940",
+      "marriedPlace": "Sundsvall",
+      "children": [
+        "p31"
+      ]
+    },
+    {
+      "id": "f22",
+      "partners": [
+        "p44",
+        "p45"
+      ],
+      "married": "1916",
+      "marriedPlace": "Göteborg",
+      "children": [
+        "p43"
+      ]
+    },
+    {
+      "id": "f23",
+      "partners": [
+        "p46",
+        "p47"
+      ],
+      "married": "1886",
+      "marriedPlace": "Uppsala",
+      "children": [
+        "p45"
+      ]
+    },
+    {
+      "id": "fx",
+      "partners": [
+        "p2",
+        "x3"
+      ],
+      "married": "1980",
+      "marriedPlace": "Borås",
+      "children": [
+        "x1",
+        "x2"
+      ],
+      "divorced": "1988"
+    }
+  ]
+}

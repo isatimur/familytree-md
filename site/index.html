@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family tree · Tell your agent about your family, get a family tree chart to print, frame or share.</title>
+<meta name="description" content="Tell your agent about your family, get a family tree chart to print, frame or share. Four chart layouts, five themes, GEDCOM in, A4 to 24 by 36 inches out. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/familytree-md/">
+<meta name="theme-color" content="#181614">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Family tree">
+<meta property="og:description" content="Tell your agent about your family, get a family tree chart to print, frame or share.">
+<meta property="og:url" content="https://isatimur.github.io/familytree-md/">
+<meta property="og:image" content="https://isatimur.github.io/familytree-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Three framed family tree charts: a green botanical descendant chart, a navy and red folk fan chart, and a bold colour-coded branch chart.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&amp;family=Karla:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="familytree-md home">familytree<b>-md</b></a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/familytree-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Family tree · open-source agent skill</p>
+        <h1>Tell your agent about your family, get a family tree chart to <em>print, frame or share.</em></h1>
+        <p class="lede">Describe your family in plain words, or hand over a GEDCOM file. Your agent checks the facts with you and draws a chart sized for a wall.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/lindqvist-fan-web.html">Try the pan and zoom version</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/familytree-md render family.json --out tree.html</code></p>
+      </div>
+      <div class="wall">
+        <a class="print print-a" href="examples/oliveira-braga.html"><img src="shots/oliveira-braga.jpg" width="1709" height="2418" alt="A botanical descendant chart of a Portuguese family: sage paper, branches that taper, leaf-shaped cards and a vine border"></a>
+        <a class="print print-b" href="examples/lindqvist-fan.html"><img src="shots/lindqvist-fan.jpg" width="1709" height="2418" alt="A fan chart of six generations in a folk style: indigo ground, red, mustard and blue sectors, names set along the arcs"></a>
+        <a class="print print-c" href="examples/harrow-remarriages.html"><img src="shots/harrow-remarriages.jpg" width="1709" height="2418" alt="A bold descendant chart with one colour for each branch of a family that has several marriages and an adoption"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">Four charts, one family</h2>
+      <p class="section-lede">Pick the chart that tells the story you want. The same file draws all four.</p>
+      <ul class="layouts">
+        <li><b>Descendant chart</b><span>One couple at the top and everyone who followed. Several marriages, half-siblings and adopted children each have a place.</span></li>
+        <li><b>Pedigree chart</b><span>You on one side and your ancestors fanning out, four to six generations deep.</span></li>
+        <li><b>Fan chart</b><span>Rings of ancestors round you, with names set along the arcs. Made to be framed.</span></li>
+        <li><b>Family group sheet</b><span>One family on one page: both partners, the marriage and a table of children.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="how-title">Ask your agent</h2>
+        <blockquote class="ask">“My grandparents José and Maria had three children. José married again after Maria died. Make a tree I can frame.”</blockquote>
+      </div>
+      <ol class="steps">
+        <li><div><b>Tell it about your family.</b><span>Names, years and places, as you remember them. Or give it a GEDCOM file from any family tree program.</span></div></li>
+        <li><div><b>It writes the file and checks it.</b><span>It never invents a date. It asks you about gaps, then shows your family in three themes.</span></div></li>
+        <li><div><b>You get a chart to print, frame or share.</b><span>One HTML file sized for A4, A3, A2 or 24 by 36 inches, plus a web version you can pan and zoom.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, frame and shapes. Every image here is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/al-masri-pedigree.html"><img src="shots/al-masri-pedigree.jpg" width="1709" height="2418" loading="lazy" alt="Heirloom theme: an engraved bone-coloured certificate with a guilloche border, showing a pedigree chart with Arabic names read right to left"></a>
+          <figcaption><b>Heirloom</b>Engraved certificate, small capitals, a guilloche border.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/calloway-group.html"><img src="shots/calloway-group.jpg" width="1709" height="2418" loading="lazy" alt="Minimal theme: a white sheet with hairlines and one blue, showing a family group sheet with a table of children"></a>
+          <figcaption><b>Minimal</b>Gallery print, hairlines, one blue, mono dates.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/oliveira-braga.html"><img src="shots/oliveira-braga.jpg" width="1709" height="2418" loading="lazy" alt="Botanical theme: sage paper with tapering branches and leaf-shaped cards in a descendant chart"></a>
+          <figcaption><b>Botanical</b>Herbarium page, tapering branches, a leafy vine.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/lindqvist-fan.html"><img src="shots/lindqvist-fan.jpg" width="1709" height="2418" loading="lazy" alt="Folk theme: a fan chart on an indigo ground with a stitched star border"></a>
+          <figcaption><b>Folk</b>Scandinavian poster, indigo, red and mustard.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/harrow-remarriages.html"><img src="shots/harrow-remarriages.jpg" width="1709" height="2418" loading="lazy" alt="Branches theme: heavy condensed type and one saturated colour for each branch of the family"></a>
+          <figcaption><b>Branches</b>Bold poster, one colour per branch.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="care-title">
+    <div class="wrap">
+      <h2 id="care-title">Made with care for real families</h2>
+      <ul class="facts">
+        <li><b>Privacy</b>One switch hides the dates, places and notes of living people before you share a chart.</li>
+        <li><b>GEDCOM in</b>Reads GEDCOM 5.5.1 from any program, skips tags it does not know, and tells you what it could not read.</li>
+        <li><b>Any script</b>Arabic, Hebrew, Persian and Urdu charts read right to left. Chinese, Japanese and Cyrillic names set cleanly.</li>
+        <li><b>No overlaps</b>The layout is deterministic and tested up to 150 people. Boxes never touch.</li>
+        <li><b>Prints on one page</b>Every example, theme and paper is printed in a real browser and checked for page count and text that fits its box.</li>
+        <li><b>No dependencies</b>One Node script. Playwright is optional, for PDF export.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/familytree-md
+/plugin install familytree-md@familytree-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/familytree-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/familytree-md render family.json --out tree.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Every family here is invented. Open the print page, or the web version to pan, zoom and search by name.</p>
+      <ul class="examples">
+        <li><b>Oliveira, Braga</b><span>Portuguese descendant chart with a remarriage and an adoption. Botanical theme.</span><span class="links"><a href="examples/oliveira-braga.html">Print</a><a href="examples/oliveira-braga-web.html">Pan and zoom</a></span></li>
+        <li><b>Al-Masri</b><span>Arabic pedigree, six generations, read right to left. Heirloom theme.</span><span class="links"><a href="examples/al-masri-pedigree.html">Print</a><a href="examples/al-masri-pedigree-web.html">Pan and zoom</a></span></li>
+        <li><b>Lindqvist</b><span>Swedish fan chart with half-siblings and an adopted grandparent. Folk theme.</span><span class="links"><a href="examples/lindqvist-fan.html">Print</a><a href="examples/lindqvist-fan-web.html">Pan and zoom</a></span></li>
+        <li><b>Harrow</b><span>Three marriages and an adoption, with living people hidden. Branches theme.</span><span class="links"><a href="examples/harrow-remarriages.html">Print</a><a href="examples/harrow-remarriages-web.html">Pan and zoom</a></span></li>
+        <li><b>Calloway</b><span>A family group sheet with an adopted child and a first marriage. Minimal theme.</span><span class="links"><a href="examples/calloway-group.html">Print</a><a href="examples/calloway-group-web.html">Pan and zoom</a></span></li>
+        <li><b>Tamm</b><span>Read straight from a GEDCOM file, with the tags it skips.</span><span class="links"><a href="examples/tamm.html">Print</a></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">familytree<b>-md</b></p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/familytree-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

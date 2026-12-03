@@ -1,0 +1,113 @@
+0 HEAD
+1 SOUR FamilyTreeExample
+2 VERS 1.0
+2 _CUSTOM an unknown tag that the reader skips
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @SUBM1@ SUBM
+1 NAME Example Compiler
+0 @I1@ INDI
+1 NAME Jaan /Tamm/
+2 GIVN Jaan
+2 SURN Tamm
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1921
+2 PLAC Tartu, Estonia
+1 DEAT
+2 DATE 11 NOV 1996
+2 PLAC Tartu, Estonia
+1 FAMS @F1@
+1 _UID 6A1F0C3E
+1 CHAN
+2 DATE 2 JAN 2020
+0 @I2@ INDI
+1 NAME Linda /Kask/
+1 SEX F
+1 BIRT
+2 DATE ABT 1925
+2 PLAC Viljandi, Estonia
+1 DEAT
+2 DATE 2 MAY 2008
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Mart /Tamm/
+1 SEX M
+1 BIRT
+2 DATE 1948
+2 PLAC Tartu, Estonia
+1 FAMC @F1@
+1 FAMS @F2@
+1 NOTE Worked as a boat builder
+2 CONT in Pärnu for most of his life.
+0 @I4@ INDI
+1 NAME Helju /Tamm/
+1 SEX F
+1 BIRT
+2 DATE 1951
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I5@ INDI
+1 NAME Toomas /Tamm/
+1 SEX M
+1 BIRT
+2 DATE 1956
+1 FAMC @F1@
+0 @I6@ INDI
+1 NAME Aino /Lepik/
+1 SEX F
+1 BIRT
+2 DATE 1950
+2 PLAC Pärnu, Estonia
+1 FAMS @F2@
+0 @I7@ INDI
+1 NAME Kadri /Tamm/
+1 SEX F
+1 BIRT
+2 DATE 1975
+1 FAMC @F2@
+0 @I8@ INDI
+1 NAME Siim /Tamm/
+1 SEX M
+1 BIRT
+2 DATE 1979
+1 FAMC @F2@
+2 PEDI adopted
+0 @I9@ INDI
+1 NAME Peeter /Ots/
+1 SEX M
+1 BIRT
+2 DATE 1949
+1 FAMS @F3@
+0 @I10@ INDI
+1 NAME Maret /Ots/
+1 SEX F
+1 BIRT
+2 DATE 1982
+1 FAMC @F3@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 CHIL @I4@
+1 CHIL @I5@
+1 MARR
+2 DATE 1946
+2 PLAC Tartu, Estonia
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I6@
+1 CHIL @I7@
+1 CHIL @I8@
+1 MARR
+2 DATE 1973
+0 @F3@ FAM
+1 HUSB @I9@
+1 WIFE @I4@
+1 CHIL @I10@
+1 MARR
+2 DATE 1980
+1 DIV Y
+0 TRLR

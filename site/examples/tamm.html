@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-mode="print">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tamm family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Amiri:wght@400;700&amp;display=swap">
+<style>
+@page{size:420mm 297mm;margin:0}
+:root{--w:420mm;--h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e5e1;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px}
+.sheet{width:min(100%,var(--w));flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 50px rgba(0,0,0,.18)}
+.sheet svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px;width:min(100%,1500px);align-items:start}
+.grid .sheet{width:100%}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;margin-top:12px;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  body{display:block;background:none;padding:0;min-height:0}
+  .sheet{width:var(--w);height:var(--h);box-shadow:none}
+  .sheet svg{width:var(--w);height:var(--h)}
+}
+
+
+.theme-heirloom .paper{fill:#ece5d2}
+.theme-heirloom .frame .rule{fill:none;stroke:#2a2017}
+.theme-heirloom .frame .wave{fill:none;stroke:#7a2232}
+.theme-heirloom .frame .gem{fill:#7a2232;stroke:#2a2017;stroke-width:.2}
+.theme-heirloom .frame .rosette circle{fill:#ece5d2;stroke:#2a2017;stroke-width:.3}
+.theme-heirloom .frame .rosette .thin{fill:none;stroke:#7a2232;stroke-width:.18}
+.theme-heirloom .frame .rosette .dot{fill:#7a2232;stroke:none}
+.theme-heirloom .frame .rosette path{stroke:#7a2232;stroke-width:.2}
+.theme-heirloom .frame .flourish path{fill:none;stroke:#7a2232;stroke-width:.35}
+.theme-heirloom .frame .flourish .gem{fill:#7a2232;stroke:none}
+.theme-heirloom .t-title{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.075em;fill:#2a2017}
+.theme-heirloom .t-sub{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;font-weight:400;letter-spacing:.02em;fill:#7a2232}
+.theme-heirloom .t-legend{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#6a5742}
+.theme-heirloom .t-foot{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.14em;fill:#2a2017}
+.theme-heirloom .edge{fill:none;stroke:#2a2017;stroke-width:.32;stroke-linejoin:round}
+.theme-heirloom .e-marriage{stroke:#7a2232;stroke-width:.42}
+.theme-heirloom .e-adopted{stroke-dasharray:1.8 1.3}
+.theme-heirloom .box{fill:#f6f1e3;stroke:#2a2017;stroke-width:.4}
+.theme-heirloom .box-in{fill:none;stroke:#7a2232;stroke-width:.14}
+.theme-heirloom .gen-1 .box{fill:#e6dcc2}
+.theme-heirloom .role-ref .box,.theme-heirloom .role-ref .box-in{stroke-dasharray:1.6 1.2}
+.theme-heirloom .role-unknown .box{fill:none;stroke-dasharray:1.2 1.4;opacity:.7}
+.theme-heirloom .role-unknown .box-in{display:none}
+.theme-heirloom .role-unknown .t-name{font-style:italic;opacity:.6}
+.theme-heirloom .t-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:500;fill:#2a2017}
+.theme-heirloom .t-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;font-weight:400;fill:#5a4836}
+.theme-heirloom .t-place{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a6650}
+.theme-heirloom .t-more{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232}
+.theme-heirloom .mlabel{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232;paint-order:stroke;stroke:#ece5d2;stroke-width:.9;stroke-linejoin:round}
+.theme-heirloom .badge circle{fill:#7a2232;stroke:#ece5d2;stroke-width:.5}
+.theme-heirloom .badge-n{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#f7efe0}
+.theme-heirloom .wedge{fill:#f3edde;stroke:#2a2017;stroke-width:.3;stroke-linejoin:round}
+.theme-heirloom .gen-2 .wedge{fill:#e2d6b9}
+.theme-heirloom .gen-3 .wedge{fill:#e9dfc6}
+.theme-heirloom .gen-4 .wedge{fill:#efe7d3}
+.theme-heirloom .gen-5 .wedge{fill:#f3ecdb}
+.theme-heirloom .gen-6 .wedge,.theme-heirloom .gen-7 .wedge{fill:#f6f1e3}
+.theme-heirloom .sector.role-unknown .wedge{fill:none;stroke-dasharray:1 1.2;opacity:.55}
+.theme-heirloom .sector.adopted .wedge{stroke-dasharray:2.2 1.2}
+.theme-heirloom .fan-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:500;fill:#2a2017}
+.theme-heirloom .fan-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#5a4836}
+.theme-heirloom .disc{fill:#7a2232;stroke:#2a2017;stroke-width:.5}
+.theme-heirloom .fan-root-name{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:700;letter-spacing:.04em;fill:#f7efe0}
+.theme-heirloom .fan-root-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#ead9bd}
+.theme-heirloom .g-head{fill:#2a2017}
+.theme-heirloom .g-role{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.2em;fill:#ece5d2}
+.theme-heirloom .g-panel{fill:#f6f1e3;stroke:#2a2017;stroke-width:.3}
+.theme-heirloom .g-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#2a2017}
+.theme-heirloom .g-label{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.1em;fill:#7a2232}
+.theme-heirloom .g-value{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#2a2017}
+.theme-heirloom .g-hair{stroke:#bba98a;stroke-width:.2}
+.theme-heirloom .g-strip{fill:#7a2232}
+.theme-heirloom .g-strip-text{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#f7efe0}
+.theme-heirloom .g-role-dark{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:700;letter-spacing:.2em;fill:#7a2232}
+.theme-heirloom .g-th{fill:#2a2017}
+.theme-heirloom .g-thtext{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.14em;fill:#ece5d2}
+.theme-heirloom .g-zebra{fill:#e2d8bf;opacity:.6}
+.theme-heirloom .g-num{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232}
+.theme-heirloom .g-cname{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#2a2017}
+.theme-heirloom .g-sex{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#7a2232}
+.theme-heirloom .g-cell{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#2a2017}
+.theme-heirloom .g-cell-sub{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#6a5742}
+.theme-heirloom .g-body{fill:none}
+.theme-heirloom .g-rule{stroke:#2a2017;stroke-width:.5}
+
+</style>
+</head>
+<body>
+<main class="sheet"><svg xmlns="http://www.w3.org/2000/svg" class="ft theme-heirloom layout-descendant" viewBox="0 0 420 297" width="420mm" height="297mm" role="img" aria-labelledby="ft0-t" data-min-pt="13.8" data-scale="2.02" data-shown="10" data-layout="descendant" data-orientation="landscape">
+<title id="ft0-t">The Tamm family</title>
+<defs></defs>
+<rect class="paper" width="420" height="297"/>
+<g class="frame">
+<rect class="rule heavy" x="8.49" y="8.49" width="403.03" height="280.03" style="stroke-width:0.78px"/>
+<rect class="rule" x="10.89" y="10.89" width="398.22" height="275.22" style="stroke-width:0.25px"/>
+<rect class="rule" x="15.13" y="15.13" width="389.73" height="266.73" style="stroke-width:0.25px"/>
+<path class="wave" d="M19.38 13.01q1.55 1.13 3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 M19.38 283.99q1.55 1.13 3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 M13.01 19.38q1.13 1.56 0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 M406.99 19.38q1.13 1.56 0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 M19.38 13.01q1.55 -1.13 3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 M19.38 283.99q1.55 -1.13 3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 t3.1 0 M13.01 19.38q-1.13 1.56 0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 M406.99 19.38q-1.13 1.56 0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11 t0 3.11" style="stroke-width:0.23px"/>
+<path class="gem" d="M210 10.32L212.69 13.01L210 15.7L207.31 13.01Z"/><path class="gem" d="M210 281.3L212.69 283.99L210 286.68L207.31 283.99Z"/><path class="gem" d="M13.01 145.81L15.7 148.5L13.01 151.19L10.32 148.5Z"/><path class="gem" d="M406.99 145.81L409.68 148.5L406.99 151.19L404.3 148.5Z"/>
+<g class="rosette"><circle cx="13.01" cy="13.01" r="6.08"/><circle cx="13.01" cy="13.01" r="4.81" class="thin"/><path d="M15.13 13.01L17.54 13.01M14.85 14.07L16.93 15.27M14.07 14.85L15.27 16.93M13.01 15.13L13.01 17.54M11.95 14.85L10.75 16.93M11.17 14.07L9.09 15.27M10.89 13.01L8.49 13.01M11.17 11.95L9.09 10.75M11.95 11.17L10.75 9.09M13.01 10.89L13.01 8.49M14.07 11.17L15.27 9.09M14.85 11.95L16.93 10.75" class="thin"/><circle cx="13.01" cy="13.01" r="1.84" class="thin"/><circle cx="13.01" cy="13.01" r="0.78" class="dot"/></g><g class="rosette"><circle cx="406.99" cy="13.01" r="6.08"/><circle cx="406.99" cy="13.01" r="4.81" class="thin"/><path d="M409.11 13.01L411.51 13.01M408.83 14.07L410.91 15.27M408.05 14.85L409.25 16.93M406.99 15.13L406.99 17.54M405.93 14.85L404.73 16.93M405.15 14.07L403.07 15.27M404.87 13.01L402.46 13.01M405.15 11.95L403.07 10.75M405.93 11.17L404.73 9.09M406.99 10.89L406.99 8.49M408.05 11.17L409.25 9.09M408.83 11.95L410.91 10.75" class="thin"/><circle cx="406.99" cy="13.01" r="1.84" class="thin"/><circle cx="406.99" cy="13.01" r="0.78" class="dot"/></g><g class="rosette"><circle cx="13.01" cy="283.99" r="6.08"/><circle cx="13.01" cy="283.99" r="4.81" class="thin"/><path d="M15.13 283.99L17.54 283.99M14.85 285.05L16.93 286.25M14.07 285.83L15.27 287.91M13.01 286.11L13.01 288.51M11.95 285.83L10.75 287.91M11.17 285.05L9.09 286.25M10.89 283.99L8.49 283.99M11.17 282.93L9.09 281.73M11.95 282.15L10.75 280.07M13.01 281.87L13.01 279.46M14.07 282.15L15.27 280.07M14.85 282.93L16.93 281.73" class="thin"/><circle cx="13.01" cy="283.99" r="1.84" class="thin"/><circle cx="13.01" cy="283.99" r="0.78" class="dot"/></g><g class="rosette"><circle cx="406.99" cy="283.99" r="6.08"/><circle cx="406.99" cy="283.99" r="4.81" class="thin"/><path d="M409.11 283.99L411.51 283.99M408.83 285.05L410.91 286.25M408.05 285.83L409.25 287.91M406.99 286.11L406.99 288.51M405.93 285.83L404.73 287.91M405.15 285.05L403.07 286.25M404.87 283.99L402.46 283.99M405.15 282.93L403.07 281.73M405.93 282.15L404.73 280.07M406.99 281.87L406.99 279.46M408.05 282.15L409.25 280.07M408.83 282.93L410.91 281.73" class="thin"/><circle cx="406.99" cy="283.99" r="1.84" class="thin"/><circle cx="406.99" cy="283.99" r="0.78" class="dot"/></g>
+<g class="flourish"><path d="M161.91 52.56H203.64M216.36 52.56H258.09"/><path class="gem" d="M210 50.29L212.26 52.56L210 54.82L207.74 52.56Z"/></g>
+</g>
+<g class="head"><text x="210" y="36.53" class="t-title" font-size="13.58" text-anchor="middle">The Tamm family</text><text x="210" y="47.8" class="t-sub" font-size="5.52" text-anchor="middle">Descendants of Jaan Tamm · 6 generations</text></g>
+<g class="chart" transform="translate(21.92 58.46) scale(2.02)">
+<path class="edge e-marriage lv-0" d="M23 46.1 L23 51.1"/>
+<path class="edge e-marriage lv-1" d="M93 16 L93 21"/>
+<path class="edge e-child lv-1" d="M23 48.6 L59.2 48.6 L59.2 8 L70 8"/>
+<path class="edge e-marriage lv-1" d="M93 56.6 L93 61.6"/>
+<path class="edge e-child lv-1" d="M23 48.6 L59.2 48.6 L70 48.6"/>
+<path class="edge e-child lv-1" d="M23 48.6 L59.2 48.6 L59.2 89.2 L70 89.2"/>
+<path class="edge e-child lv-2" d="M93 18.5 L129.2 18.5 L129.2 8.7 L140 8.7"/>
+<path class="edge e-child e-adopted lv-2" d="M93 18.5 L129.2 18.5 L129.2 28.3 L140 28.3"/>
+<path class="edge e-child lv-2" d="M93 59.1 L129.2 59.1 L140 59.1"/>
+<text x="47.4" y="47.6" class="mlabel" font-size="2.4" text-anchor="start">1946</text>
+<text x="117.4" y="17.5" class="mlabel" font-size="2.4" text-anchor="start">1973</text>
+<text x="117.4" y="58.1" class="mlabel" font-size="2.4" text-anchor="start">1980</text>
+<g class="person role-person sex-m gen-1" data-box="0,30.1,46,16" data-id="I1" data-name="Jaan Tamm"><rect class="box" x="0" y="30.1" width="46" height="16" rx=".5"/><rect class="box-in" x="0.9" y="31" width="44.2" height="14.2" rx=".2"/><text x="23" y="36.96" class="t-name" font-size="3.55" text-anchor="middle">Jaan Tamm</text><text x="23" y="41.16" class="t-life" font-size="2.8" text-anchor="middle">1921–1996</text></g>
+<g class="person role-spouse sex-f gen-1" data-box="0,51.1,46,16" data-id="I2" data-name="Linda Kask"><rect class="box" x="0" y="51.1" width="46" height="16" rx=".5"/><rect class="box-in" x="0.9" y="52" width="44.2" height="14.2" rx=".2"/><text x="23" y="57.96" class="t-name" font-size="3.55" text-anchor="middle">Linda Kask</text><text x="23" y="62.16" class="t-life" font-size="2.8" text-anchor="middle">c. 1925–2008</text></g>
+<g class="person role-person sex-m gen-2" data-box="70,0,46,16" data-id="I3" data-name="Mart Tamm"><rect class="box" x="70" y="0" width="46" height="16" rx=".5"/><rect class="box-in" x="70.9" y="0.9" width="44.2" height="14.2" rx=".2"/><text x="93" y="6.86" class="t-name" font-size="3.55" text-anchor="middle">Mart Tamm</text><text x="93" y="11.06" class="t-life" font-size="2.8" text-anchor="middle">b. 1948</text></g>
+<g class="person role-spouse sex-f gen-2" data-box="70,21,46,16" data-id="I6" data-name="Aino Lepik"><rect class="box" x="70" y="21" width="46" height="16" rx=".5"/><rect class="box-in" x="70.9" y="21.9" width="44.2" height="14.2" rx=".2"/><text x="93" y="27.86" class="t-name" font-size="3.55" text-anchor="middle">Aino Lepik</text><text x="93" y="32.06" class="t-life" font-size="2.8" text-anchor="middle">b. 1950</text></g>
+<g class="person role-person sex-f gen-3" data-box="140,0.7,46,16" data-id="I7" data-name="Kadri Tamm"><rect class="box" x="140" y="0.7" width="46" height="16" rx=".5"/><rect class="box-in" x="140.9" y="1.6" width="44.2" height="14.2" rx=".2"/><text x="163" y="7.56" class="t-name" font-size="3.55" text-anchor="middle">Kadri Tamm</text><text x="163" y="11.76" class="t-life" font-size="2.8" text-anchor="middle">b. 1975</text></g>
+<g class="person role-person sex-m gen-3 adopted" data-box="140,20.3,46,16" data-id="I8" data-name="Siim Tamm"><rect class="box" x="140" y="20.3" width="46" height="16" rx=".5"/><rect class="box-in" x="140.9" y="21.2" width="44.2" height="14.2" rx=".2"/><text x="163" y="27.16" class="t-name" font-size="3.55" text-anchor="middle">Siim Tamm</text><text x="163" y="31.36" class="t-life" font-size="2.8" text-anchor="middle">b. 1979 · adopted</text></g>
+<g class="person role-person sex-f gen-2" data-box="70,40.6,46,16" data-id="I4" data-name="Helju Tamm"><rect class="box" x="70" y="40.6" width="46" height="16" rx=".5"/><rect class="box-in" x="70.9" y="41.5" width="44.2" height="14.2" rx=".2"/><text x="93" y="47.46" class="t-name" font-size="3.55" text-anchor="middle">Helju Tamm</text><text x="93" y="51.66" class="t-life" font-size="2.8" text-anchor="middle">b. 1951</text></g>
+<g class="person role-spouse sex-m gen-2" data-box="70,61.6,46,16" data-id="I9" data-name="Peeter Ots"><rect class="box" x="70" y="61.6" width="46" height="16" rx=".5"/><rect class="box-in" x="70.9" y="62.5" width="44.2" height="14.2" rx=".2"/><text x="93" y="68.46" class="t-name" font-size="3.55" text-anchor="middle">Peeter Ots</text><text x="93" y="72.66" class="t-life" font-size="2.8" text-anchor="middle">b. 1949</text></g>
+<g class="person role-person sex-f gen-3" data-box="140,51.1,46,16" data-id="I10" data-name="Maret Ots"><rect class="box" x="140" y="51.1" width="46" height="16" rx=".5"/><rect class="box-in" x="140.9" y="52" width="44.2" height="14.2" rx=".2"/><text x="163" y="57.96" class="t-name" font-size="3.55" text-anchor="middle">Maret Ots</text><text x="163" y="62.16" class="t-life" font-size="2.8" text-anchor="middle">b. 1982</text></g>
+<g class="person role-person sex-m gen-2" data-box="70,81.2,46,16" data-id="I5" data-name="Toomas Tamm"><rect class="box" x="70" y="81.2" width="46" height="16" rx=".5"/><rect class="box-in" x="70.9" y="82.1" width="44.2" height="14.2" rx=".2"/><text x="93" y="88.06" class="t-name" font-size="3.55" text-anchor="middle">Toomas Tamm</text><text x="93" y="92.26" class="t-life" font-size="2.8" text-anchor="middle">b. 1956</text></g>
+</g>
+<g class="foot"><text x="210" y="272.96" class="t-legend" font-size="4.1" text-anchor="middle">Dashed line: adopted</text></g>
+</svg></main>
+
+</body>
+</html>

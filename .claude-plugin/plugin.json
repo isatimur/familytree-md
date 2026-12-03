@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "familytree-md",
+  "displayName": "Family tree",
+  "version": "0.1.0",
+  "description": "Tell your agent about your family, get a family tree chart to print, frame or share. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/familytree-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/familytree-md/",
+  "repository": "https://github.com/isatimur/familytree-md",
+  "license": "MIT",
+  "keywords": ["family-tree", "genealogy", "gedcom", "pedigree", "fan-chart", "agent-skill", "claude-code", "claude-skill"]
+}

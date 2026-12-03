@@ -1,0 +1,308 @@
+{
+  "title": "The Harrow family",
+  "subtitle": "Three marriages, one adoption and a crowd of cousins",
+  "footer": "A made-up family for the example",
+  "lang": "en",
+  "layout": "descendant",
+  "theme": "branches",
+  "paper": "a2",
+  "root": "ed",
+  "generations": 4,
+  "privacy": "hide-living",
+  "people": [
+    {
+      "id": "ed",
+      "name": "Edmund Harrow",
+      "sex": "M",
+      "born": "1931",
+      "died": "2009",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "ru",
+      "name": "Ruth Calder",
+      "sex": "F",
+      "born": "1934",
+      "died": "1998",
+      "bornPlace": "York"
+    },
+    {
+      "id": "di",
+      "name": "Diane Whitlock",
+      "sex": "F",
+      "born": "1941",
+      "note": "Divorced 1983"
+    },
+    {
+      "id": "gw",
+      "name": "Gwen Pryor",
+      "sex": "F",
+      "born": "1948",
+      "bornPlace": "Bath"
+    },
+    {
+      "id": "ja",
+      "name": "James Harrow",
+      "sex": "M",
+      "born": "1957",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "su",
+      "name": "Susan Harrow",
+      "sex": "F",
+      "born": "1959",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "pe",
+      "name": "Peter Harrow",
+      "sex": "M",
+      "born": "1962",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "ka",
+      "name": "Katherine Harrow",
+      "sex": "F",
+      "born": "1970",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "ti",
+      "name": "Tim Harrow",
+      "sex": "M",
+      "born": "1973",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "cl",
+      "name": "Clare Ashby",
+      "sex": "F",
+      "born": "1958",
+      "bornPlace": "Hull"
+    },
+    {
+      "id": "ro",
+      "name": "Roy Dunmore",
+      "sex": "M",
+      "born": "1955",
+      "bornPlace": "Sheffield"
+    },
+    {
+      "id": "an",
+      "name": "Andrew Nolan",
+      "sex": "M",
+      "born": "1961",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "mo",
+      "name": "Moira Kerr",
+      "sex": "F",
+      "born": "1964",
+      "bornPlace": "Glasgow"
+    },
+    {
+      "id": "sa",
+      "name": "Sam Okafor",
+      "sex": "M",
+      "born": "1968",
+      "bornPlace": "London"
+    },
+    {
+      "id": "ho",
+      "name": "Hannah Harrow",
+      "sex": "F",
+      "born": "1985",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "ol",
+      "name": "Oliver Harrow",
+      "sex": "M",
+      "born": "1988",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "ma",
+      "name": "Matilda Dunmore",
+      "sex": "F",
+      "born": "1983",
+      "bornPlace": "Sheffield"
+    },
+    {
+      "id": "be",
+      "name": "Ben Dunmore",
+      "sex": "M",
+      "born": "1986",
+      "bornPlace": "Sheffield"
+    },
+    {
+      "id": "ni",
+      "name": "Nina Nolan",
+      "sex": "F",
+      "born": "1992",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "fi",
+      "name": "Finn Harrow",
+      "sex": "M",
+      "born": "1991",
+      "bornPlace": "Glasgow"
+    },
+    {
+      "id": "ar",
+      "name": "Arlo Harrow",
+      "sex": "M",
+      "born": "1995",
+      "bornPlace": "Glasgow"
+    },
+    {
+      "id": "ad",
+      "name": "Ada Okafor",
+      "sex": "F",
+      "born": "1999",
+      "bornPlace": "London"
+    },
+    {
+      "id": "ev",
+      "name": "Eve Harrow",
+      "sex": "F",
+      "born": "2012",
+      "bornPlace": "Leeds"
+    },
+    {
+      "id": "zo",
+      "name": "Zoe Whitlock",
+      "sex": "F",
+      "born": "1989",
+      "note": "Adopted by Edmund and Gwen"
+    },
+    {
+      "id": "le",
+      "name": "Leo Petrov",
+      "sex": "M",
+      "born": "1986",
+      "bornPlace": "Leeds"
+    }
+  ],
+  "families": [
+    {
+      "id": "f1",
+      "partners": [
+        "ed",
+        "ru"
+      ],
+      "married": "1955",
+      "marriedPlace": "York",
+      "children": [
+        "ja",
+        "su"
+      ]
+    },
+    {
+      "id": "f2",
+      "partners": [
+        "ed",
+        "di"
+      ],
+      "married": "1960",
+      "marriedPlace": "Leeds",
+      "children": [
+        "pe",
+        "ka",
+        "ti"
+      ],
+      "divorced": "1983"
+    },
+    {
+      "id": "f3",
+      "partners": [
+        "ed",
+        "gw"
+      ],
+      "married": "1985",
+      "marriedPlace": "Bath",
+      "adopted": [
+        "zo"
+      ]
+    },
+    {
+      "id": "f4",
+      "partners": [
+        "su",
+        "ro"
+      ],
+      "married": "1982",
+      "marriedPlace": "Hull",
+      "children": [
+        "ma",
+        "be"
+      ]
+    },
+    {
+      "id": "f5",
+      "partners": [
+        "ja",
+        "cl"
+      ],
+      "married": "1984",
+      "marriedPlace": "Leeds",
+      "children": [
+        "ho",
+        "ol"
+      ]
+    },
+    {
+      "id": "f6",
+      "partners": [
+        "ka",
+        "an"
+      ],
+      "married": "1990",
+      "marriedPlace": "Leeds",
+      "children": [
+        "ni"
+      ]
+    },
+    {
+      "id": "f7",
+      "partners": [
+        "pe",
+        "mo"
+      ],
+      "married": "1990",
+      "marriedPlace": "Glasgow",
+      "children": [
+        "fi",
+        "ar"
+      ]
+    },
+    {
+      "id": "f8",
+      "partners": [
+        "ti",
+        "sa"
+      ],
+      "married": "1997",
+      "marriedPlace": "London",
+      "children": [
+        "ad"
+      ]
+    },
+    {
+      "id": "f9",
+      "partners": [
+        "ol",
+        "le"
+      ],
+      "married": "2010",
+      "marriedPlace": "Leeds",
+      "children": [
+        "ev"
+      ]
+    }
+  ]
+}

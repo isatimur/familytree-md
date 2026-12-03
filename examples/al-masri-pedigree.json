@@ -1,0 +1,551 @@
+{
+  "title": "عائلة المصري",
+  "lang": "ar",
+  "layout": "pedigree",
+  "theme": "heirloom",
+  "paper": "a2",
+  "root": "p1",
+  "generations": 6,
+  "footer": "شجرة متخيّلة للمثال",
+  "people": [
+    {
+      "id": "p1",
+      "name": "ليلى المصري",
+      "sex": "F",
+      "born": "1996",
+      "bornPlace": "القاهرة"
+    },
+    {
+      "id": "p2",
+      "name": "كريم المصري",
+      "sex": "M",
+      "born": "1967",
+      "bornPlace": "الإسكندرية"
+    },
+    {
+      "id": "p3",
+      "name": "فاطمة السكندري",
+      "sex": "F",
+      "born": "1969",
+      "bornPlace": "بيروت"
+    },
+    {
+      "id": "p4",
+      "name": "هاني المصري",
+      "sex": "M",
+      "born": "1940",
+      "bornPlace": "دمشق",
+      "died": "2019"
+    },
+    {
+      "id": "p5",
+      "name": "دلال الحلبي",
+      "sex": "F",
+      "born": "1942",
+      "bornPlace": "تونس",
+      "died": "2026"
+    },
+    {
+      "id": "p6",
+      "name": "وليد المصري",
+      "sex": "M",
+      "born": "1913",
+      "bornPlace": "عمّان",
+      "died": "1971"
+    },
+    {
+      "id": "p7",
+      "name": "سلمى السكندري",
+      "sex": "F",
+      "born": "1915",
+      "bornPlace": "حلب",
+      "died": "1978"
+    },
+    {
+      "id": "p8",
+      "name": "فادي المصري",
+      "sex": "M",
+      "born": "1886",
+      "bornPlace": "بيروت",
+      "died": "1951"
+    },
+    {
+      "id": "p9",
+      "name": "نادية الحلبي",
+      "sex": "F",
+      "born": "1888",
+      "bornPlace": "بغداد",
+      "died": "1958"
+    },
+    {
+      "id": "p10",
+      "name": "إبراهيم المصري",
+      "sex": "M",
+      "born": "1859",
+      "bornPlace": "تونس",
+      "died": "1931"
+    },
+    {
+      "id": "p11",
+      "name": "سناء السكندري",
+      "sex": "F",
+      "born": "1861",
+      "bornPlace": "القاهرة",
+      "died": "1938"
+    },
+    {
+      "id": "p12",
+      "name": "جمال السكندري",
+      "sex": "M",
+      "born": "1892",
+      "bornPlace": "تونس",
+      "died": "1967"
+    },
+    {
+      "id": "p13",
+      "name": "عائشة التونسي",
+      "sex": "F",
+      "born": "1892",
+      "bornPlace": "القاهرة",
+      "died": "1972"
+    },
+    {
+      "id": "p14",
+      "name": "عمر التونسي",
+      "sex": "M",
+      "born": "1864",
+      "bornPlace": "القاهرة",
+      "died": "1938"
+    },
+    {
+      "id": "p15",
+      "name": "سلمى الفاسي",
+      "sex": "F",
+      "born": "1868",
+      "bornPlace": "عمّان",
+      "died": "1947"
+    },
+    {
+      "id": "p16",
+      "name": "رامي الحلبي",
+      "sex": "M",
+      "born": "1919",
+      "bornPlace": "بيروت",
+      "died": "1987"
+    },
+    {
+      "id": "p17",
+      "name": "منى الحمصي",
+      "sex": "F",
+      "born": "1919",
+      "bornPlace": "بغداد",
+      "died": "1992"
+    },
+    {
+      "id": "p18",
+      "name": "حسن الحلبي",
+      "sex": "M",
+      "born": "1889",
+      "bornPlace": "حلب",
+      "died": "1974"
+    },
+    {
+      "id": "p19",
+      "name": "مريم القاسمي",
+      "sex": "F",
+      "born": "1891",
+      "bornPlace": "الإسكندرية",
+      "died": "1953"
+    },
+    {
+      "id": "p20",
+      "name": "إبراهيم الحمصي",
+      "sex": "M",
+      "born": "1891",
+      "bornPlace": "بغداد",
+      "died": "1958"
+    },
+    {
+      "id": "p21",
+      "name": "دلال الشامي",
+      "sex": "F",
+      "born": "1895",
+      "bornPlace": "دمشق",
+      "died": "1967"
+    },
+    {
+      "id": "p22",
+      "name": "طارق الحمصي",
+      "sex": "M",
+      "born": "1864",
+      "bornPlace": "عمّان",
+      "died": "1940"
+    },
+    {
+      "id": "p23",
+      "name": "فاطمة التونسي",
+      "sex": "F",
+      "born": "1866",
+      "bornPlace": "حلب",
+      "died": "1947"
+    },
+    {
+      "id": "p24",
+      "name": "ماجد السكندري",
+      "sex": "M",
+      "born": "1946",
+      "bornPlace": "عمّان",
+      "died": "2007"
+    },
+    {
+      "id": "p25",
+      "name": "وفاء التونسي",
+      "sex": "F",
+      "born": "1946",
+      "bornPlace": "حلب",
+      "died": "2012"
+    },
+    {
+      "id": "p26",
+      "name": "زياد السكندري",
+      "sex": "M",
+      "born": "1916",
+      "bornPlace": "تونس",
+      "died": "1994"
+    },
+    {
+      "id": "p27",
+      "name": "سوسن العمّاني",
+      "sex": "F",
+      "born": "1918",
+      "bornPlace": "القاهرة",
+      "died": "2001"
+    },
+    {
+      "id": "p28",
+      "name": "خالد العمّاني",
+      "sex": "M",
+      "born": "1889",
+      "bornPlace": "الإسكندرية",
+      "died": "1948"
+    },
+    {
+      "id": "p29",
+      "name": "أمل السكندري",
+      "sex": "F",
+      "born": "1889",
+      "bornPlace": "بيروت",
+      "died": "1953"
+    },
+    {
+      "id": "p30",
+      "name": "فادي التونسي",
+      "sex": "M",
+      "born": "1918",
+      "bornPlace": "حلب",
+      "died": "1978"
+    },
+    {
+      "id": "p31",
+      "name": "فاطمة الفاسي",
+      "sex": "F",
+      "born": "1922",
+      "bornPlace": "الإسكندرية",
+      "died": "1987"
+    },
+    {
+      "id": "p32",
+      "name": "عمر التونسي",
+      "sex": "M",
+      "born": "1891",
+      "bornPlace": "دمشق",
+      "died": "1960"
+    },
+    {
+      "id": "p33",
+      "name": "هدى الحمصي",
+      "sex": "F",
+      "born": "1893",
+      "bornPlace": "تونس",
+      "died": "1967"
+    },
+    {
+      "id": "p34",
+      "name": "زياد التونسي",
+      "sex": "M",
+      "born": "1860",
+      "bornPlace": "الإسكندرية",
+      "died": "1940"
+    },
+    {
+      "id": "p35",
+      "name": "منى العمّاني",
+      "sex": "F",
+      "born": "1862",
+      "bornPlace": "بيروت",
+      "died": "1947"
+    },
+    {
+      "id": "p36",
+      "name": "كريم الفاسي",
+      "sex": "M",
+      "born": "1888",
+      "bornPlace": "عمّان",
+      "died": "1967"
+    },
+    {
+      "id": "p37",
+      "name": "رنا العمّاني",
+      "sex": "F",
+      "born": "1892",
+      "bornPlace": "حلب",
+      "died": "1976"
+    },
+    {
+      "id": "p38",
+      "name": "حسن العمّاني",
+      "sex": "M",
+      "born": "1860",
+      "bornPlace": "بيروت",
+      "died": "1942"
+    },
+    {
+      "id": "p39",
+      "name": "زينب الحلبي",
+      "sex": "F",
+      "born": "1864",
+      "bornPlace": "بغداد",
+      "died": "1923"
+    }
+  ],
+  "families": [
+    {
+      "id": "f1",
+      "partners": [
+        "p2",
+        "p3"
+      ],
+      "married": "1994",
+      "marriedPlace": "الإسكندرية",
+      "children": [
+        "p1"
+      ]
+    },
+    {
+      "id": "f2",
+      "partners": [
+        "p4",
+        "p5"
+      ],
+      "married": "1965",
+      "marriedPlace": "دمشق",
+      "children": [
+        "p2"
+      ]
+    },
+    {
+      "id": "f3",
+      "partners": [
+        "p6",
+        "p7"
+      ],
+      "married": "1938",
+      "marriedPlace": "عمّان",
+      "children": [
+        "p4"
+      ]
+    },
+    {
+      "id": "f4",
+      "partners": [
+        "p8",
+        "p9"
+      ],
+      "married": "1911",
+      "marriedPlace": "بيروت",
+      "children": [
+        "p6"
+      ]
+    },
+    {
+      "id": "f5",
+      "partners": [
+        "p10",
+        "p11"
+      ],
+      "married": "1884",
+      "marriedPlace": "تونس",
+      "children": [
+        "p8"
+      ]
+    },
+    {
+      "id": "f6",
+      "partners": [
+        "p12",
+        "p13"
+      ],
+      "married": "1913",
+      "marriedPlace": "تونس",
+      "children": [
+        "p7"
+      ]
+    },
+    {
+      "id": "f7",
+      "partners": [
+        "p14",
+        "p15"
+      ],
+      "married": "1890",
+      "marriedPlace": "القاهرة",
+      "children": [
+        "p13"
+      ]
+    },
+    {
+      "id": "f8",
+      "partners": [
+        "p16",
+        "p17"
+      ],
+      "married": "1940",
+      "marriedPlace": "بيروت",
+      "children": [
+        "p5"
+      ]
+    },
+    {
+      "id": "f9",
+      "partners": [
+        "p18",
+        "p19"
+      ],
+      "married": "1917",
+      "marriedPlace": "حلب",
+      "children": [
+        "p16"
+      ]
+    },
+    {
+      "id": "f10",
+      "partners": [
+        "p20",
+        "p21"
+      ],
+      "married": "1917",
+      "marriedPlace": "بغداد",
+      "children": [
+        "p17"
+      ]
+    },
+    {
+      "id": "f11",
+      "partners": [
+        "p22",
+        "p23"
+      ],
+      "married": "1889",
+      "marriedPlace": "عمّان",
+      "children": [
+        "p20"
+      ]
+    },
+    {
+      "id": "f12",
+      "partners": [
+        "p24",
+        "p25"
+      ],
+      "married": "1967",
+      "marriedPlace": "عمّان",
+      "children": [
+        "p3"
+      ]
+    },
+    {
+      "id": "f13",
+      "partners": [
+        "p26",
+        "p27"
+      ],
+      "married": "1944",
+      "marriedPlace": "تونس",
+      "children": [
+        "p24"
+      ]
+    },
+    {
+      "id": "f14",
+      "partners": [
+        "p28",
+        "p29"
+      ],
+      "married": "1916",
+      "marriedPlace": "الإسكندرية",
+      "children": [
+        "p27"
+      ]
+    },
+    {
+      "id": "f15",
+      "partners": [
+        "p30",
+        "p31"
+      ],
+      "married": "1944",
+      "marriedPlace": "حلب",
+      "children": [
+        "p25"
+      ]
+    },
+    {
+      "id": "f16",
+      "partners": [
+        "p32",
+        "p33"
+      ],
+      "married": "1916",
+      "marriedPlace": "دمشق",
+      "children": [
+        "p30"
+      ]
+    },
+    {
+      "id": "f17",
+      "partners": [
+        "p34",
+        "p35"
+      ],
+      "married": "1889",
+      "marriedPlace": "الإسكندرية",
+      "children": [
+        "p32"
+      ]
+    },
+    {
+      "id": "f18",
+      "partners": [
+        "p36",
+        "p37"
+      ],
+      "married": "1920",
+      "marriedPlace": "عمّان",
+      "children": [
+        "p31"
+      ]
+    },
+    {
+      "id": "f19",
+      "partners": [
+        "p38",
+        "p39"
+      ],
+      "married": "1890",
+      "marriedPlace": "بيروت",
+      "children": [
+        "p37"
+      ]
+    }
+  ]
+}

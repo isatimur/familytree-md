@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="web" data-mode="web">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Harrow family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=DM+Mono:wght@400;500&amp;family=Noto+Sans+Arabic:wght@400;700&amp;display=swap">
+<style>
+@page{size:420mm 594mm;margin:0}
+:root{--w:420mm;--h:594mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e5e1;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px}
+.sheet{width:min(100%,var(--w));flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 50px rgba(0,0,0,.18)}
+.sheet svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px;width:min(100%,1500px);align-items:start}
+.grid .sheet{width:100%}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;margin-top:12px;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  body{display:block;background:none;padding:0;min-height:0}
+  .sheet{width:var(--w);height:var(--h);box-shadow:none}
+  .sheet svg{width:var(--w);height:var(--h)}
+}
+
+html.web,html.web body{height:100%;overflow:hidden;background:#24262b}
+.web .vp{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.web .vp.drag{cursor:grabbing}
+.web .stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.web .stage svg{display:block}
+.web .ui{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;padding:6px;border-radius:12px;background:rgba(20,21,24,.88);box-shadow:0 8px 30px rgba(0,0,0,.35);font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:5;max-width:calc(100vw - 20px)}
+.web .ui input{width:min(200px,38vw);height:36px;border:0;border-radius:8px;padding:0 12px;background:#fff;color:#111;font:inherit}
+.web .ui button{height:36px;min-width:40px;border:0;border-radius:8px;background:#3a3d44;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.web .ui button:hover{background:#4a4e57}
+.web .ui :focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+.web .hit{filter:drop-shadow(0 0 2.2px #ff2d55) drop-shadow(0 0 5px #ff2d55)}
+@media print{html.web,html.web body{height:auto;overflow:visible;background:none}.web .vp{position:static;overflow:visible}.web .stage{position:static;transform:none!important;box-shadow:none}.web .ui{display:none}}
+
+
+.theme-branches .paper{fill:#ffffff}
+.theme-branches .frame .base{fill:#0f0f12}
+.theme-branches .t-title{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:900;font-stretch:72%;letter-spacing:-.01em;text-transform:uppercase;fill:#0f0f12}
+.theme-branches .t-sub{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;letter-spacing:.04em;fill:#0f0f12}
+.theme-branches .t-legend{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#5b5f68}
+.theme-branches .t-foot{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;fill:#0f0f12}
+.theme-branches .edge{fill:none;stroke:var(--b,#0f0f12);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.theme-branches .e-marriage{stroke:#0f0f12;stroke-width:1.1}
+.theme-branches .e-adopted{stroke-dasharray:.1 2.6;stroke-width:1.6}
+.theme-branches .box{fill:var(--b,#0f0f12);stroke:none}
+.theme-branches .gen-1 .box{fill:#0f0f12}
+.theme-branches .role-spouse .box{fill:#fff;stroke:var(--b,#0f0f12);stroke-width:1}
+.theme-branches .role-ref .box{fill:#fff;stroke:var(--b,#0f0f12);stroke-width:.8;stroke-dasharray:1.5 1.2}
+.theme-branches .role-unknown .box{fill:none;stroke:#b5b8c0;stroke-width:.6;stroke-dasharray:1.2 1.4}
+.theme-branches .t-name{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:800;font-stretch:88%;fill:var(--bi,#fff)}
+.theme-branches .t-life{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:400;fill:var(--bi,#fff);opacity:.88}
+.theme-branches .t-place{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:500;fill:var(--bi,#fff);opacity:.8}
+.theme-branches .gen-1 .t-name{fill:#fff}
+.theme-branches .gen-1 .t-life,.theme-branches .gen-1 .t-place{fill:#fff}
+.theme-branches .role-spouse .t-name,.theme-branches .role-ref .t-name{fill:#0f0f12}
+.theme-branches .role-spouse .t-life,.theme-branches .role-spouse .t-place,.theme-branches .role-ref .t-life{fill:#4a4e57}
+.theme-branches .role-unknown .t-name{fill:#8b8f98;font-weight:600}
+.theme-branches .t-more{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;fill:#0f0f12}
+.theme-branches .mlabel{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#0f0f12;paint-order:stroke;stroke:#fff;stroke-width:1;stroke-linejoin:round}
+.theme-branches .badge circle{fill:#0f0f12;stroke:#fff;stroke-width:.6}
+.theme-branches .badge-n{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;fill:#fff}
+.theme-branches .wedge{stroke:#fff;stroke-width:1.1;stroke-linejoin:round}
+.theme-branches .sector.role-unknown .wedge{fill:none;stroke:#c9ccd3;stroke-width:.5;stroke-dasharray:1 1.2}
+.theme-branches .sector.adopted .wedge{stroke:#0f0f12;stroke-dasharray:2 1.2}
+.theme-branches .fan-name{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:800;font-stretch:88%;fill:var(--ink)}
+.theme-branches .fan-life{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:var(--ink);opacity:.88}
+.theme-branches .disc{fill:#0f0f12}
+.theme-branches .fan-root-name{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:900;font-stretch:80%;text-transform:uppercase;fill:#fff}
+.theme-branches .fan-root-life{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#d6d8de}
+.theme-branches .g-head{fill:#0f0f12}
+.theme-branches .g-role{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;letter-spacing:.16em;fill:#fff}
+.theme-branches .g-panel{fill:#f3f3f1}
+.theme-branches .g-name{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:900;font-stretch:78%;text-transform:uppercase;fill:#0f0f12}
+.theme-branches .g-label{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#5b5f68}
+.theme-branches .g-value{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:600;font-stretch:92%;fill:#0f0f12}
+.theme-branches .g-hair{stroke:#d3d4d8;stroke-width:.22}
+.theme-branches .g-strip{fill:#ff4b2b}
+.theme-branches .g-strip-text{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:700;fill:#fff}
+.theme-branches .g-role-dark{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;letter-spacing:.16em;fill:#0f0f12}
+.theme-branches .g-th{fill:#0f0f12}
+.theme-branches .g-thtext{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-weight:500;letter-spacing:.1em;fill:#fff}
+.theme-branches .g-zebra{fill:#f3f3f1}
+.theme-branches .g-num{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:900;fill:#ff4b2b}
+.theme-branches .g-cname{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-weight:800;font-stretch:90%;fill:#0f0f12}
+.theme-branches .g-sex{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;fill:#6c3cff}
+.theme-branches .g-cell{font-family:"DM Mono","SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;fill:#0f0f12}
+.theme-branches .g-cell-sub{font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;fill:#5b5f68}
+.theme-branches .g-body{fill:none}
+.theme-branches .g-rule{stroke:#0f0f12;stroke-width:.7}
+
+</style>
+</head>
+<body>
+<div class="vp" id="vp"><div class="stage" id="stage"><svg xmlns="http://www.w3.org/2000/svg" class="ft theme-branches layout-descendant" viewBox="0 0 420 594" width="420mm" height="594mm" role="img" aria-labelledby="ft0-t" data-min-pt="9.7" data-scale="1.43" data-shown="25" data-layout="descendant" data-orientation="portrait">
+<title id="ft0-t">The Harrow family</title>
+<defs></defs>
+<rect class="paper" width="420" height="594"/>
+<g class="frame"><rect x="0" y="0" width="60.05" height="11" style="fill:#ff4b2b"/><rect x="60" y="0" width="60.05" height="11" style="fill:#00a99d"/><rect x="120" y="0" width="60.05" height="11" style="fill:#ffb400"/><rect x="180" y="0" width="60.05" height="11" style="fill:#6c3cff"/><rect x="240" y="0" width="60.05" height="11" style="fill:#ff3f8e"/><rect x="300" y="0" width="60.05" height="11" style="fill:#1fa85a"/><rect x="360" y="0" width="60.05" height="11" style="fill:#1d6bff"/><rect class="base" x="25" y="573" width="370" height="1.4"/></g>
+<g class="head"><text x="29" y="67.6" class="t-title" font-size="30" text-anchor="start">The Harrow family</text><text x="29" y="86" class="t-sub" font-size="8" text-anchor="start">Three marriages, one adoption and a crowd of cousins</text></g>
+<g class="chart" transform="translate(25 144.6) scale(1.43)">
+<path class="edge e-marriage lv-0" d="M3.2 87.8 L1.6 87.8 Q0 87.8 0 89.4 L0 149.2 Q0 150.8 1.6 150.8 L3.2 150.8"/>
+<path class="edge e-marriage lv-0" d="M3.2 108.8 L0 108.8"/>
+<path class="edge e-marriage lv-0" d="M3.2 129.8 L0 129.8"/>
+<path class="edge e-marriage lv-0" d="M3.2 150.8 L0 150.8"/>
+<path class="edge e-marriage lv-1" d="M96.2 25.8 L96.2 30.8" style="--b:#ff4b2b;--bi:#ffffff"/>
+<path class="edge e-child lv-1" d="M51.6 108.8 L57.4 108.8 Q62.4 108.8 62.4 103.8 L62.4 22.8 Q62.4 17.8 67.4 17.8 L73.2 17.8" style="--b:#ff4b2b;--bi:#ffffff"/>
+<path class="edge e-marriage lv-1" d="M96.2 76.2 L96.2 81.2" style="--b:#00a99d;--bi:#ffffff"/>
+<path class="edge e-child lv-1" d="M51.6 108.8 L57.4 108.8 Q62.4 108.8 62.4 103.8 L62.4 73.2 Q62.4 68.2 67.4 68.2 L73.2 68.2" style="--b:#00a99d;--bi:#ffffff"/>
+<path class="edge e-marriage lv-1" d="M96.2 116.8 L96.2 121.8" style="--b:#ffb400;--bi:#111111"/>
+<path class="edge e-child lv-1" d="M51.6 129.8 L57.4 129.8 Q62.4 129.8 62.4 124.8 L62.4 113.8 Q62.4 108.8 67.4 108.8 L73.2 108.8" style="--b:#ffb400;--bi:#111111"/>
+<path class="edge e-marriage lv-1" d="M96.2 157.4 L96.2 162.4" style="--b:#6c3cff;--bi:#ffffff"/>
+<path class="edge e-child lv-1" d="M51.6 129.8 L57.4 129.8 Q62.4 129.8 62.4 134.8 L62.4 144.4 Q62.4 149.4 67.4 149.4 L73.2 149.4" style="--b:#6c3cff;--bi:#ffffff"/>
+<path class="edge e-marriage lv-1" d="M96.2 198 L96.2 203" style="--b:#ff3f8e;--bi:#ffffff"/>
+<path class="edge e-child lv-1" d="M51.6 129.8 L57.4 129.8 Q62.4 129.8 62.4 134.8 L62.4 185 Q62.4 190 67.4 190 L73.2 190" style="--b:#ff3f8e;--bi:#ffffff"/>
+<path class="edge e-child e-adopted lv-1" d="M51.6 150.8 L57.4 150.8 Q62.4 150.8 62.4 155.8 L62.4 225.6 Q62.4 230.6 67.4 230.6 L73.2 230.6" style="--b:#1fa85a;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 28.3 L127.4 28.3 Q132.4 28.3 132.4 23.3 L132.4 13 Q132.4 8 137.4 8 L143.2 8" style="--b:#ff4b2b;--bi:#ffffff"/>
+<path class="edge e-marriage lv-2" d="M166.2 35.6 L166.2 40.6" style="--b:#ff4b2b;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 28.3 L132.05 28.3 Q132.4 28.3 132.4 27.95 L132.4 27.95 Q132.4 27.6 132.75 27.6 L143.2 27.6" style="--b:#ff4b2b;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 78.7 L127.5 78.7 Q132.4 78.7 132.4 73.8 L132.4 73.8 Q132.4 68.9 137.3 68.9 L143.2 68.9" style="--b:#00a99d;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 78.7 L127.5 78.7 Q132.4 78.7 132.4 83.6 L132.4 83.6 Q132.4 88.5 137.3 88.5 L143.2 88.5" style="--b:#00a99d;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 119.3 L127.5 119.3 Q132.4 119.3 132.4 114.4 L132.4 114.4 Q132.4 109.5 137.3 109.5 L143.2 109.5" style="--b:#ffb400;--bi:#111111"/>
+<path class="edge e-child lv-2" d="M96.2 119.3 L127.5 119.3 Q132.4 119.3 132.4 124.2 L132.4 124.2 Q132.4 129.1 137.3 129.1 L143.2 129.1" style="--b:#ffb400;--bi:#111111"/>
+<path class="edge e-child lv-2" d="M96.2 159.9 L127.4 159.9 Q132.4 159.9 137.4 159.9 L143.2 159.9" style="--b:#6c3cff;--bi:#ffffff"/>
+<path class="edge e-child lv-2" d="M96.2 200.5 L127.4 200.5 Q132.4 200.5 137.4 200.5 L143.2 200.5" style="--b:#ff3f8e;--bi:#ffffff"/>
+<path class="edge e-child lv-3" d="M166.2 38.1 L197.4 38.1 Q202.4 38.1 207.4 38.1 L213.2 38.1" style="--b:#ff4b2b;--bi:#ffffff"/>
+<g class="person role-person sex-m gen-1" data-box="3.2,79.8,46,16" data-id="ed" data-name="Edmund Harrow"><rect class="box" x="3.2" y="79.8" width="46" height="16" rx="1.4"/><text x="26.2" y="86.66" class="t-name" font-size="3.55" text-anchor="middle">Edmund Harrow</text><text x="26.2" y="90.86" class="t-life" font-size="2.8" text-anchor="middle">1931–2009</text></g>
+<g class="person role-spouse sex-f gen-1" data-box="3.2,100.8,46,16" data-id="ru" data-name="Ruth Calder"><rect class="box" x="3.2" y="100.8" width="46" height="16" rx="6.5"/><text x="26.2" y="107.66" class="t-name" font-size="3.55" text-anchor="middle">Ruth Calder</text><text x="26.2" y="111.86" class="t-life" font-size="2.8" text-anchor="middle">1934–1998</text></g>
+<g class="person role-spouse sex-f gen-1 hid" data-box="3.2,121.8,46,16" data-id="di" data-name="Diane Whitlock"><rect class="box" x="3.2" y="121.8" width="46" height="16" rx="6.5"/><text x="26.2" y="128.66" class="t-name" font-size="3.55" text-anchor="middle">Diane Whitlock</text><text x="26.2" y="132.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-f gen-1 hid" data-box="3.2,142.8,46,16" data-id="gw" data-name="Gwen Pryor"><rect class="box" x="3.2" y="142.8" width="46" height="16" rx="6.5"/><text x="26.2" y="149.66" class="t-name" font-size="3.55" text-anchor="middle">Gwen Pryor</text><text x="26.2" y="153.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-2 hid" data-box="73.2,9.8,46,16" data-id="ja" data-name="James Harrow" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="73.2" y="9.8" width="46" height="16" rx="1.4"/><text x="96.2" y="16.66" class="t-name" font-size="3.55" text-anchor="middle">James Harrow</text><text x="96.2" y="20.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-f gen-2 hid" data-box="73.2,30.8,46,16" data-id="cl" data-name="Clare Ashby" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="73.2" y="30.8" width="46" height="16" rx="6.5"/><text x="96.2" y="37.66" class="t-name" font-size="3.55" text-anchor="middle">Clare Ashby</text><text x="96.2" y="41.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-3 hid" data-box="143.2,0,46,16" data-id="ho" data-name="Hannah Harrow" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="143.2" y="0" width="46" height="16" rx="6.5"/><text x="166.2" y="6.86" class="t-name" font-size="3.55" text-anchor="middle">Hannah Harrow</text><text x="166.2" y="11.06" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-3 hid" data-box="143.2,19.6,46,16" data-id="ol" data-name="Oliver Harrow" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="143.2" y="19.6" width="46" height="16" rx="1.4"/><text x="166.2" y="26.46" class="t-name" font-size="3.55" text-anchor="middle">Oliver Harrow</text><text x="166.2" y="30.66" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-m gen-3 hid" data-box="143.2,40.6,46,16" data-id="le" data-name="Leo Petrov" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="143.2" y="40.6" width="46" height="16" rx="1.4"/><text x="166.2" y="47.46" class="t-name" font-size="3.55" text-anchor="middle">Leo Petrov</text><text x="166.2" y="51.66" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-4 hid" data-box="213.2,30.1,46,16" data-id="ev" data-name="Eve Harrow" style="--b:#ff4b2b;--bi:#ffffff"><rect class="box" x="213.2" y="30.1" width="46" height="16" rx="6.5"/><text x="236.2" y="36.96" class="t-name" font-size="3.55" text-anchor="middle">Eve Harrow</text><text x="236.2" y="41.16" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-2 hid" data-box="73.2,60.2,46,16" data-id="su" data-name="Susan Harrow" style="--b:#00a99d;--bi:#ffffff"><rect class="box" x="73.2" y="60.2" width="46" height="16" rx="6.5"/><text x="96.2" y="67.06" class="t-name" font-size="3.55" text-anchor="middle">Susan Harrow</text><text x="96.2" y="71.26" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-m gen-2 hid" data-box="73.2,81.2,46,16" data-id="ro" data-name="Roy Dunmore" style="--b:#00a99d;--bi:#ffffff"><rect class="box" x="73.2" y="81.2" width="46" height="16" rx="1.4"/><text x="96.2" y="88.06" class="t-name" font-size="3.55" text-anchor="middle">Roy Dunmore</text><text x="96.2" y="92.26" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-3 hid" data-box="143.2,60.9,46,16" data-id="ma" data-name="Matilda Dunmore" style="--b:#00a99d;--bi:#ffffff"><rect class="box" x="143.2" y="60.9" width="46" height="16" rx="6.5"/><text x="166.2" y="67.76" class="t-name" font-size="3.55" text-anchor="middle">Matilda Dunmore</text><text x="166.2" y="71.96" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-3 hid" data-box="143.2,80.5,46,16" data-id="be" data-name="Ben Dunmore" style="--b:#00a99d;--bi:#ffffff"><rect class="box" x="143.2" y="80.5" width="46" height="16" rx="1.4"/><text x="166.2" y="87.36" class="t-name" font-size="3.55" text-anchor="middle">Ben Dunmore</text><text x="166.2" y="91.56" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-2 hid" data-box="73.2,100.8,46,16" data-id="pe" data-name="Peter Harrow" style="--b:#ffb400;--bi:#111111"><rect class="box" x="73.2" y="100.8" width="46" height="16" rx="1.4"/><text x="96.2" y="107.66" class="t-name" font-size="3.55" text-anchor="middle">Peter Harrow</text><text x="96.2" y="111.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-f gen-2 hid" data-box="73.2,121.8,46,16" data-id="mo" data-name="Moira Kerr" style="--b:#ffb400;--bi:#111111"><rect class="box" x="73.2" y="121.8" width="46" height="16" rx="6.5"/><text x="96.2" y="128.66" class="t-name" font-size="3.55" text-anchor="middle">Moira Kerr</text><text x="96.2" y="132.86" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-3 hid" data-box="143.2,101.5,46,16" data-id="fi" data-name="Finn Harrow" style="--b:#ffb400;--bi:#111111"><rect class="box" x="143.2" y="101.5" width="46" height="16" rx="1.4"/><text x="166.2" y="108.36" class="t-name" font-size="3.55" text-anchor="middle">Finn Harrow</text><text x="166.2" y="112.56" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-3 hid" data-box="143.2,121.1,46,16" data-id="ar" data-name="Arlo Harrow" style="--b:#ffb400;--bi:#111111"><rect class="box" x="143.2" y="121.1" width="46" height="16" rx="1.4"/><text x="166.2" y="127.96" class="t-name" font-size="3.55" text-anchor="middle">Arlo Harrow</text><text x="166.2" y="132.16" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-2 hid" data-box="73.2,141.4,46,16" data-id="ka" data-name="Katherine Harrow" style="--b:#6c3cff;--bi:#ffffff"><rect class="box" x="73.2" y="141.4" width="46" height="16" rx="6.5"/><text x="96.2" y="148.26" class="t-name" font-size="3.55" text-anchor="middle">Katherine Harrow</text><text x="96.2" y="152.46" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-m gen-2 hid" data-box="73.2,162.4,46,16" data-id="an" data-name="Andrew Nolan" style="--b:#6c3cff;--bi:#ffffff"><rect class="box" x="73.2" y="162.4" width="46" height="16" rx="1.4"/><text x="96.2" y="169.26" class="t-name" font-size="3.55" text-anchor="middle">Andrew Nolan</text><text x="96.2" y="173.46" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-3 hid" data-box="143.2,151.9,46,16" data-id="ni" data-name="Nina Nolan" style="--b:#6c3cff;--bi:#ffffff"><rect class="box" x="143.2" y="151.9" width="46" height="16" rx="6.5"/><text x="166.2" y="158.76" class="t-name" font-size="3.55" text-anchor="middle">Nina Nolan</text><text x="166.2" y="162.96" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-m gen-2 hid" data-box="73.2,182,46,16" data-id="ti" data-name="Tim Harrow" style="--b:#ff3f8e;--bi:#ffffff"><rect class="box" x="73.2" y="182" width="46" height="16" rx="1.4"/><text x="96.2" y="188.86" class="t-name" font-size="3.55" text-anchor="middle">Tim Harrow</text><text x="96.2" y="193.06" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-spouse sex-m gen-2 hid" data-box="73.2,203,46,16" data-id="sa" data-name="Sam Okafor" style="--b:#ff3f8e;--bi:#ffffff"><rect class="box" x="73.2" y="203" width="46" height="16" rx="1.4"/><text x="96.2" y="209.86" class="t-name" font-size="3.55" text-anchor="middle">Sam Okafor</text><text x="96.2" y="214.06" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-3 hid" data-box="143.2,192.5,46,16" data-id="ad" data-name="Ada Okafor" style="--b:#ff3f8e;--bi:#ffffff"><rect class="box" x="143.2" y="192.5" width="46" height="16" rx="6.5"/><text x="166.2" y="199.36" class="t-name" font-size="3.55" text-anchor="middle">Ada Okafor</text><text x="166.2" y="203.56" class="t-life" font-size="2.8" text-anchor="middle">Living</text></g>
+<g class="person role-person sex-f gen-2 hid adopted" data-box="73.2,222.6,46,16" data-id="zo" data-name="Zoe Whitlock" style="--b:#1fa85a;--bi:#ffffff"><rect class="box" x="73.2" y="222.6" width="46" height="16" rx="6.5"/><text x="96.2" y="229.46" class="t-name" font-size="3.55" text-anchor="middle">Zoe Whitlock</text><text x="96.2" y="233.66" class="t-life" font-size="2.8" text-anchor="middle">Living · adopted</text></g>
+<g class="badge"><circle cx="49.2" cy="108.8" r="2.3"/><text x="49.2" y="109.65" class="badge-n" font-size="2.4" text-anchor="middle">1</text></g>
+<g class="badge"><circle cx="49.2" cy="129.8" r="2.3"/><text x="49.2" y="130.65" class="badge-n" font-size="2.4" text-anchor="middle">2</text></g>
+<g class="badge"><circle cx="49.2" cy="150.8" r="2.3"/><text x="49.2" y="151.65" class="badge-n" font-size="2.4" text-anchor="middle">3</text></g>
+</g>
+<g class="foot"><text x="29" y="557.8" class="t-legend" font-size="5.8" text-anchor="start">Dashed line: adopted   ·   Numbers match each partner   ·   Dates and places hidden for living people</text><text x="29" y="567" class="t-foot" font-size="6.6" text-anchor="start">A made-up family for the example</text></g>
+</svg></div></div>
+<div class="ui" role="toolbar" aria-label="Chart controls"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><button type="button" data-act="out" aria-label="Zoom out">&minus;</button><button type="button" data-act="fit" aria-label="Fit chart to window">Fit</button><button type="button" data-act="in" aria-label="Zoom in">+</button></div>
+<script>(function(){
+var vp=document.getElementById('vp'),st=document.getElementById('stage'),q=document.getElementById('q');
+var s=1,x=0,y=0,lo=0.1,hi=10,pts={},last=null;
+function apply(){st.style.transform='translate('+x+'px,'+y+'px) scale('+s+')';}
+function fit(){var r=vp.getBoundingClientRect(),w=st.offsetWidth,h=st.offsetHeight;s=Math.min(r.width/w,r.height/h)*0.96;lo=s*0.5;hi=Math.max(8,s*12);x=(r.width-w*s)/2;y=(r.height-h*s)/2;apply();}
+function zoomAt(cx,cy,f){var n=Math.min(hi,Math.max(lo,s*f));f=n/s;x=cx-(cx-x)*f;y=cy-(cy-y)*f;s=n;apply();}
+function centre(f){var r=vp.getBoundingClientRect();zoomAt(r.width/2,r.height/2,f);}
+vp.addEventListener('wheel',function(e){e.preventDefault();var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.ctrlKey?0.01:0.0016)));},{passive:false});
+vp.addEventListener('pointerdown',function(e){if(e.target.closest('.ui'))return;vp.setPointerCapture(e.pointerId);pts[e.pointerId]={x:e.clientX,y:e.clientY};vp.classList.add('drag');last=null;});
+vp.addEventListener('pointermove',function(e){var p=pts[e.pointerId];if(!p)return;var ids=Object.keys(pts);
+if(ids.length===1){x+=e.clientX-p.x;y+=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;apply();}
+else if(ids.length===2){var o=pts[ids[0]===String(e.pointerId)?ids[1]:ids[0]];var d0=Math.hypot(p.x-o.x,p.y-o.y);p.x=e.clientX;p.y=e.clientY;var d1=Math.hypot(p.x-o.x,p.y-o.y);if(d0>0){var r=vp.getBoundingClientRect();zoomAt((p.x+o.x)/2-r.left,(p.y+o.y)/2-r.top,d1/d0);}}});
+function up(e){delete pts[e.pointerId];if(!Object.keys(pts).length)vp.classList.remove('drag');}
+vp.addEventListener('pointerup',up);vp.addEventListener('pointercancel',up);
+vp.addEventListener('dblclick',function(e){var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,2);});
+document.querySelector('.ui').addEventListener('click',function(e){var a=e.target.getAttribute('data-act');if(a==='in')centre(1.4);else if(a==='out')centre(1/1.4);else if(a==='fit')fit();});
+addEventListener('keydown',function(e){if(e.target===q)return;var k=e.key;if(k==='+'||k==='=')centre(1.25);else if(k==='-')centre(0.8);else if(k==='0')fit();else if(k==='ArrowLeft')x+=60,apply();else if(k==='ArrowRight')x-=60,apply();else if(k==='ArrowUp')y+=60,apply();else if(k==='ArrowDown')y-=60,apply();});
+q.addEventListener('input',function(){var t=q.value.trim().toLowerCase(),hits=[];[].forEach.call(st.querySelectorAll('.hit'),function(n){n.classList.remove('hit');});
+if(!t)return;[].forEach.call(st.querySelectorAll('[data-name]'),function(n){if(n.getAttribute('data-name').toLowerCase().indexOf(t)>-1){n.classList.add('hit');hits.push(n);}});
+if(!hits.length)return;var a=hits[0].getBoundingClientRect(),b=st.getBoundingClientRect(),v=vp.getBoundingClientRect();var px=(a.left+a.width/2-b.left)/s,py=(a.top+a.height/2-b.top)/s;s=Math.min(hi,Math.max(s,lo*4));x=v.width/2-px*s;y=v.height/2-py*s;apply();});
+addEventListener('resize',fit);fit();
+})();</script>
+</body>
+</html>

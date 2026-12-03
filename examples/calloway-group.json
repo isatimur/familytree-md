@@ -1,0 +1,224 @@
+{
+  "title": "Calloway family group sheet",
+  "footer": "Compiled for the family archive",
+  "lang": "en",
+  "layout": "group",
+  "theme": "minimal",
+  "paper": "a3",
+  "family": "f1",
+  "details": "places",
+  "people": [
+    {
+      "id": "wi",
+      "name": "William Calloway",
+      "sex": "M",
+      "born": "12 MAR 1926",
+      "died": "3 NOV 2004",
+      "bornPlace": "Dunmore, Ireland"
+    },
+    {
+      "id": "ha",
+      "name": "Harriet Pell",
+      "sex": "F",
+      "born": "ABT 1929",
+      "died": "17 JAN 2011",
+      "bornPlace": "Brighton, England"
+    },
+    {
+      "id": "gf",
+      "name": "Thomas Calloway",
+      "sex": "M",
+      "born": "1898",
+      "died": "1967",
+      "bornPlace": "Cork, Ireland"
+    },
+    {
+      "id": "gm",
+      "name": "Nora Brennan",
+      "sex": "F",
+      "born": "1901",
+      "died": "1980",
+      "bornPlace": "Cork, Ireland"
+    },
+    {
+      "id": "pf",
+      "name": "Albert Pell",
+      "sex": "M",
+      "born": "1895",
+      "died": "1962",
+      "bornPlace": "Brighton, England"
+    },
+    {
+      "id": "pm",
+      "name": "Edith Wren",
+      "sex": "F",
+      "born": "1899",
+      "died": "1985",
+      "bornPlace": "Lewes, England"
+    },
+    {
+      "id": "sg",
+      "name": "Samuel Gray",
+      "sex": "M",
+      "born": "1925",
+      "died": "1990",
+      "bornPlace": "Lewes, England"
+    },
+    {
+      "id": "c1",
+      "name": "Dorothy Calloway",
+      "sex": "F",
+      "born": "8 JUN 1951",
+      "died": "2 AUG 2020",
+      "bornPlace": "Brighton, England"
+    },
+    {
+      "id": "c2",
+      "name": "Robert Calloway",
+      "sex": "M",
+      "born": "19 FEB 1953",
+      "bornPlace": "Brighton, England"
+    },
+    {
+      "id": "c3",
+      "name": "Eileen Calloway",
+      "sex": "F",
+      "born": "1955",
+      "bornPlace": "Brighton, England"
+    },
+    {
+      "id": "c4",
+      "name": "Michael Calloway",
+      "sex": "M",
+      "born": "30 SEP 1957",
+      "bornPlace": "Leeds, England"
+    },
+    {
+      "id": "c5",
+      "name": "Patrick Calloway",
+      "sex": "M",
+      "born": "1960",
+      "died": "1961",
+      "bornPlace": "Leeds, England",
+      "note": "Died in infancy"
+    },
+    {
+      "id": "c6",
+      "name": "Anne Calloway",
+      "sex": "F",
+      "born": "1962",
+      "bornPlace": "Leeds, England"
+    },
+    {
+      "id": "c7",
+      "name": "Joseph Calloway",
+      "sex": "M",
+      "born": "1965",
+      "bornPlace": "Leeds, England"
+    },
+    {
+      "id": "s1",
+      "name": "Frank Dyer",
+      "sex": "M",
+      "born": "1949",
+      "died": "2015",
+      "bornPlace": "Hove, England"
+    },
+    {
+      "id": "s2",
+      "name": "Linda Ford",
+      "sex": "F",
+      "born": "1955",
+      "bornPlace": "Reading, England"
+    },
+    {
+      "id": "s3",
+      "name": "Keith Marsh",
+      "sex": "M",
+      "born": "1953",
+      "bornPlace": "Leeds, England"
+    }
+  ],
+  "families": [
+    {
+      "id": "f1",
+      "partners": [
+        "wi",
+        "ha"
+      ],
+      "married": "4 JUN 1950",
+      "marriedPlace": "Brighton, England",
+      "children": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c7"
+      ],
+      "adopted": [
+        "c6"
+      ]
+    },
+    {
+      "id": "f0",
+      "partners": [
+        "gf",
+        "gm"
+      ],
+      "married": "1922",
+      "marriedPlace": "Cork, Ireland",
+      "children": [
+        "wi"
+      ]
+    },
+    {
+      "id": "f00",
+      "partners": [
+        "pf",
+        "pm"
+      ],
+      "married": "1925",
+      "marriedPlace": "Lewes, England",
+      "children": [
+        "ha"
+      ]
+    },
+    {
+      "id": "f2",
+      "partners": [
+        "ha",
+        "sg"
+      ],
+      "married": "1947",
+      "marriedPlace": "Lewes, England"
+    },
+    {
+      "id": "f3",
+      "partners": [
+        "c1",
+        "s1"
+      ],
+      "married": "1974",
+      "marriedPlace": "Brighton, England"
+    },
+    {
+      "id": "f4",
+      "partners": [
+        "c2",
+        "s2"
+      ],
+      "married": "1980",
+      "marriedPlace": "Reading, England"
+    },
+    {
+      "id": "f5",
+      "partners": [
+        "c3",
+        "s3"
+      ],
+      "married": "1983",
+      "marriedPlace": "Leeds, England"
+    }
+  ]
+}

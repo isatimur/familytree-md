@@ -1,0 +1,508 @@
+{
+  "title": "A família Oliveira de Braga",
+  "footer": "Árvore inventada para exemplo",
+  "lang": "pt",
+  "layout": "descendant",
+  "theme": "botanical",
+  "paper": "a2",
+  "root": "jo",
+  "generations": 5,
+  "people": [
+    {
+      "id": "jo",
+      "name": "Joaquim Oliveira",
+      "sex": "M",
+      "born": "1912",
+      "died": "1988",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "am",
+      "name": "Amélia Ferreira",
+      "sex": "F",
+      "born": "1915",
+      "died": "1951",
+      "bornPlace": "Guimarães"
+    },
+    {
+      "id": "lu",
+      "name": "Lucília Machado",
+      "sex": "F",
+      "born": "1924",
+      "died": "2009",
+      "bornPlace": "Barcelos"
+    },
+    {
+      "id": "ma",
+      "name": "Manuel Oliveira",
+      "sex": "M",
+      "born": "1937",
+      "died": "2019",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "te",
+      "name": "Teresa Oliveira",
+      "sex": "F",
+      "born": "1939",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "an",
+      "name": "António Oliveira",
+      "sex": "M",
+      "born": "1943",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "ro",
+      "name": "Rosa Oliveira",
+      "sex": "F",
+      "born": "1947",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "fe",
+      "name": "Fernando Oliveira",
+      "sex": "M",
+      "born": "1955",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "is",
+      "name": "Isabel Oliveira",
+      "sex": "F",
+      "born": "1958",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "gr",
+      "name": "Graça Pinto",
+      "sex": "F",
+      "born": "1940",
+      "bornPlace": "Viana do Castelo"
+    },
+    {
+      "id": "al",
+      "name": "Alberto Sá",
+      "sex": "M",
+      "born": "1936",
+      "died": "2012",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "lo",
+      "name": "Lurdes Faria",
+      "sex": "F",
+      "born": "1945",
+      "bornPlace": "Fafe"
+    },
+    {
+      "id": "he",
+      "name": "Henrique Lopes",
+      "sex": "M",
+      "born": "1944",
+      "bornPlace": "Famalicão"
+    },
+    {
+      "id": "pa",
+      "name": "Paula Neves",
+      "sex": "F",
+      "born": "1957",
+      "bornPlace": "Guimarães"
+    },
+    {
+      "id": "jc",
+      "name": "José Cunha",
+      "sex": "M",
+      "born": "1956",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "pl",
+      "name": "Paulo Oliveira",
+      "sex": "M",
+      "born": "1963",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "cr",
+      "name": "Cristina Oliveira",
+      "sex": "F",
+      "born": "1966",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "nu",
+      "name": "Nuno Oliveira",
+      "sex": "M",
+      "born": "1970",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "jn",
+      "name": "Joana Sá",
+      "sex": "F",
+      "born": "1962",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "rc",
+      "name": "Ricardo Sá",
+      "sex": "M",
+      "born": "1965",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "sa",
+      "name": "Sandra Oliveira",
+      "sex": "F",
+      "born": "1971",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "mi",
+      "name": "Miguel Oliveira",
+      "sex": "M",
+      "born": "1975",
+      "bornPlace": "Braga",
+      "note": "Adotado aos dois anos"
+    },
+    {
+      "id": "ve",
+      "name": "Vera Lopes",
+      "sex": "F",
+      "born": "1974",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "br",
+      "name": "Bruno Oliveira",
+      "sex": "M",
+      "born": "1982",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "ca",
+      "name": "Carla Oliveira",
+      "sex": "F",
+      "born": "1985",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "to",
+      "name": "Tomás Cunha",
+      "sex": "M",
+      "born": "1986",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "mr",
+      "name": "Marta Ribeiro",
+      "sex": "F",
+      "born": "1965",
+      "bornPlace": "Lisboa"
+    },
+    {
+      "id": "pg",
+      "name": "Pedro Gomes",
+      "sex": "M",
+      "born": "1964",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "ra",
+      "name": "Rui Alves",
+      "sex": "M",
+      "born": "1960",
+      "bornPlace": "Aveiro"
+    },
+    {
+      "id": "so",
+      "name": "Sónia Matos",
+      "sex": "F",
+      "born": "1968",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "cl",
+      "name": "Cláudia Rocha",
+      "sex": "F",
+      "born": "1972",
+      "bornPlace": "Coimbra"
+    },
+    {
+      "id": "hu",
+      "name": "Hugo Teixeira",
+      "sex": "M",
+      "born": "1969",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "lm",
+      "name": "Luís Moreira",
+      "sex": "M",
+      "born": "1972",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "di",
+      "name": "Diogo Oliveira",
+      "sex": "M",
+      "born": "1992",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "mt",
+      "name": "Matilde Oliveira",
+      "sex": "F",
+      "born": "1995",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "le",
+      "name": "Leonor Gomes",
+      "sex": "F",
+      "born": "1994",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "ib",
+      "name": "Inês Alves",
+      "sex": "F",
+      "born": "1990",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "af",
+      "name": "Afonso Alves",
+      "sex": "M",
+      "born": "1993",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "ri",
+      "name": "Rita Sá",
+      "sex": "F",
+      "born": "1995",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "go",
+      "name": "Gonçalo Sá",
+      "sex": "M",
+      "born": "2003",
+      "bornPlace": "Porto"
+    },
+    {
+      "id": "mn",
+      "name": "Mariana Teixeira",
+      "sex": "F",
+      "born": "1999",
+      "bornPlace": "Braga"
+    },
+    {
+      "id": "gu",
+      "name": "Guilherme Moreira",
+      "sex": "M",
+      "born": "2000",
+      "bornPlace": "Braga"
+    }
+  ],
+  "families": [
+    {
+      "id": "f1",
+      "partners": [
+        "jo",
+        "am"
+      ],
+      "married": "1936",
+      "marriedPlace": "Braga",
+      "children": [
+        "ma",
+        "te",
+        "an",
+        "ro"
+      ]
+    },
+    {
+      "id": "f2",
+      "partners": [
+        "jo",
+        "lu"
+      ],
+      "married": "1953",
+      "marriedPlace": "Braga",
+      "children": [
+        "fe",
+        "is"
+      ]
+    },
+    {
+      "id": "f3",
+      "partners": [
+        "ma",
+        "gr"
+      ],
+      "married": "1962",
+      "marriedPlace": "Braga",
+      "children": [
+        "pl",
+        "cr",
+        "nu"
+      ]
+    },
+    {
+      "id": "f4",
+      "partners": [
+        "te",
+        "al"
+      ],
+      "married": "1960",
+      "marriedPlace": "Porto",
+      "children": [
+        "jn",
+        "rc"
+      ]
+    },
+    {
+      "id": "f5",
+      "partners": [
+        "an",
+        "lo"
+      ],
+      "married": "1969",
+      "marriedPlace": "Fafe",
+      "children": [
+        "sa"
+      ],
+      "adopted": [
+        "mi"
+      ]
+    },
+    {
+      "id": "f6",
+      "partners": [
+        "ro",
+        "he"
+      ],
+      "married": "1972",
+      "marriedPlace": "Braga",
+      "children": [
+        "ve"
+      ]
+    },
+    {
+      "id": "f7",
+      "partners": [
+        "fe",
+        "pa"
+      ],
+      "married": "1981",
+      "marriedPlace": "Guimarães",
+      "children": [
+        "br",
+        "ca"
+      ]
+    },
+    {
+      "id": "f8",
+      "partners": [
+        "is",
+        "jc"
+      ],
+      "married": "1985",
+      "marriedPlace": "Braga",
+      "children": [
+        "to"
+      ]
+    },
+    {
+      "id": "f9",
+      "partners": [
+        "pl",
+        "mr"
+      ],
+      "married": "1990",
+      "marriedPlace": "Lisboa",
+      "children": [
+        "di",
+        "mt"
+      ]
+    },
+    {
+      "id": "f10",
+      "partners": [
+        "cr",
+        "pg"
+      ],
+      "married": "1992",
+      "marriedPlace": "Porto",
+      "children": [
+        "le"
+      ]
+    },
+    {
+      "id": "f11",
+      "partners": [
+        "jn",
+        "ra"
+      ],
+      "married": "1988",
+      "marriedPlace": "Aveiro",
+      "children": [
+        "ib",
+        "af"
+      ]
+    },
+    {
+      "id": "f12",
+      "partners": [
+        "rc",
+        "so"
+      ],
+      "married": "1993",
+      "marriedPlace": "Porto",
+      "children": [
+        "ri"
+      ],
+      "divorced": true
+    },
+    {
+      "id": "f13",
+      "partners": [
+        "rc",
+        "cl"
+      ],
+      "married": "2001",
+      "marriedPlace": "Porto",
+      "children": [
+        "go"
+      ]
+    },
+    {
+      "id": "f14",
+      "partners": [
+        "sa",
+        "hu"
+      ],
+      "married": "1997",
+      "marriedPlace": "Braga",
+      "children": [
+        "mn"
+      ]
+    },
+    {
+      "id": "f15",
+      "partners": [
+        "ve",
+        "lm"
+      ],
+      "married": "1998",
+      "marriedPlace": "Braga",
+      "children": [
+        "gu"
+      ]
+    }
+  ]
+}

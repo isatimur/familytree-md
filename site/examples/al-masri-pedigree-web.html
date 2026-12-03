@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="web" data-mode="web">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عائلة المصري</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Amiri:wght@400;700&amp;display=swap">
+<style>
+@page{size:420mm 594mm;margin:0}
+:root{--w:420mm;--h:594mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e5e1;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px}
+.sheet{width:min(100%,var(--w));flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 50px rgba(0,0,0,.18)}
+.sheet svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px;width:min(100%,1500px);align-items:start}
+.grid .sheet{width:100%}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;margin-top:12px;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  body{display:block;background:none;padding:0;min-height:0}
+  .sheet{width:var(--w);height:var(--h);box-shadow:none}
+  .sheet svg{width:var(--w);height:var(--h)}
+}
+
+html.web,html.web body{height:100%;overflow:hidden;background:#24262b}
+.web .vp{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.web .vp.drag{cursor:grabbing}
+.web .stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.web .stage svg{display:block}
+.web .ui{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;padding:6px;border-radius:12px;background:rgba(20,21,24,.88);box-shadow:0 8px 30px rgba(0,0,0,.35);font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:5;max-width:calc(100vw - 20px)}
+.web .ui input{width:min(200px,38vw);height:36px;border:0;border-radius:8px;padding:0 12px;background:#fff;color:#111;font:inherit}
+.web .ui button{height:36px;min-width:40px;border:0;border-radius:8px;background:#3a3d44;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.web .ui button:hover{background:#4a4e57}
+.web .ui :focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+.web .hit{filter:drop-shadow(0 0 2.2px #ff2d55) drop-shadow(0 0 5px #ff2d55)}
+@media print{html.web,html.web body{height:auto;overflow:visible;background:none}.web .vp{position:static;overflow:visible}.web .stage{position:static;transform:none!important;box-shadow:none}.web .ui{display:none}}
+
+
+.theme-heirloom .paper{fill:#ece5d2}
+.theme-heirloom .frame .rule{fill:none;stroke:#2a2017}
+.theme-heirloom .frame .wave{fill:none;stroke:#7a2232}
+.theme-heirloom .frame .gem{fill:#7a2232;stroke:#2a2017;stroke-width:.2}
+.theme-heirloom .frame .rosette circle{fill:#ece5d2;stroke:#2a2017;stroke-width:.3}
+.theme-heirloom .frame .rosette .thin{fill:none;stroke:#7a2232;stroke-width:.18}
+.theme-heirloom .frame .rosette .dot{fill:#7a2232;stroke:none}
+.theme-heirloom .frame .rosette path{stroke:#7a2232;stroke-width:.2}
+.theme-heirloom .frame .flourish path{fill:none;stroke:#7a2232;stroke-width:.35}
+.theme-heirloom .frame .flourish .gem{fill:#7a2232;stroke:none}
+.theme-heirloom .t-title{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.075em;fill:#2a2017}
+.theme-heirloom .t-sub{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;font-weight:400;letter-spacing:.02em;fill:#7a2232}
+.theme-heirloom .t-legend{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#6a5742}
+.theme-heirloom .t-foot{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.14em;fill:#2a2017}
+.theme-heirloom .edge{fill:none;stroke:#2a2017;stroke-width:.32;stroke-linejoin:round}
+.theme-heirloom .e-marriage{stroke:#7a2232;stroke-width:.42}
+.theme-heirloom .e-adopted{stroke-dasharray:1.8 1.3}
+.theme-heirloom .box{fill:#f6f1e3;stroke:#2a2017;stroke-width:.4}
+.theme-heirloom .box-in{fill:none;stroke:#7a2232;stroke-width:.14}
+.theme-heirloom .gen-1 .box{fill:#e6dcc2}
+.theme-heirloom .role-ref .box,.theme-heirloom .role-ref .box-in{stroke-dasharray:1.6 1.2}
+.theme-heirloom .role-unknown .box{fill:none;stroke-dasharray:1.2 1.4;opacity:.7}
+.theme-heirloom .role-unknown .box-in{display:none}
+.theme-heirloom .role-unknown .t-name{font-style:italic;opacity:.6}
+.theme-heirloom .t-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:500;fill:#2a2017}
+.theme-heirloom .t-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;font-weight:400;fill:#5a4836}
+.theme-heirloom .t-place{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a6650}
+.theme-heirloom .t-more{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232}
+.theme-heirloom .mlabel{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232;paint-order:stroke;stroke:#ece5d2;stroke-width:.9;stroke-linejoin:round}
+.theme-heirloom .badge circle{fill:#7a2232;stroke:#ece5d2;stroke-width:.5}
+.theme-heirloom .badge-n{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#f7efe0}
+.theme-heirloom .wedge{fill:#f3edde;stroke:#2a2017;stroke-width:.3;stroke-linejoin:round}
+.theme-heirloom .gen-2 .wedge{fill:#e2d6b9}
+.theme-heirloom .gen-3 .wedge{fill:#e9dfc6}
+.theme-heirloom .gen-4 .wedge{fill:#efe7d3}
+.theme-heirloom .gen-5 .wedge{fill:#f3ecdb}
+.theme-heirloom .gen-6 .wedge,.theme-heirloom .gen-7 .wedge{fill:#f6f1e3}
+.theme-heirloom .sector.role-unknown .wedge{fill:none;stroke-dasharray:1 1.2;opacity:.55}
+.theme-heirloom .sector.adopted .wedge{stroke-dasharray:2.2 1.2}
+.theme-heirloom .fan-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:500;fill:#2a2017}
+.theme-heirloom .fan-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#5a4836}
+.theme-heirloom .disc{fill:#7a2232;stroke:#2a2017;stroke-width:.5}
+.theme-heirloom .fan-root-name{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:700;letter-spacing:.04em;fill:#f7efe0}
+.theme-heirloom .fan-root-life{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#ead9bd}
+.theme-heirloom .g-head{fill:#2a2017}
+.theme-heirloom .g-role{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.2em;fill:#ece5d2}
+.theme-heirloom .g-panel{fill:#f6f1e3;stroke:#2a2017;stroke-width:.3}
+.theme-heirloom .g-name{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#2a2017}
+.theme-heirloom .g-label{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.1em;fill:#7a2232}
+.theme-heirloom .g-value{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#2a2017}
+.theme-heirloom .g-hair{stroke:#bba98a;stroke-width:.2}
+.theme-heirloom .g-strip{fill:#7a2232}
+.theme-heirloom .g-strip-text{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#f7efe0}
+.theme-heirloom .g-role-dark{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:700;letter-spacing:.2em;fill:#7a2232}
+.theme-heirloom .g-th{fill:#2a2017}
+.theme-heirloom .g-thtext{font-family:"Cormorant SC","Cormorant Garamond","Iowan Old Style",Georgia,"Amiri","Noto Naskh Arabic",serif;font-weight:600;letter-spacing:.14em;fill:#ece5d2}
+.theme-heirloom .g-zebra{fill:#e2d8bf;opacity:.6}
+.theme-heirloom .g-num{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#7a2232}
+.theme-heirloom .g-cname{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-weight:600;fill:#2a2017}
+.theme-heirloom .g-sex{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#7a2232}
+.theme-heirloom .g-cell{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;fill:#2a2017}
+.theme-heirloom .g-cell-sub{font-family:"EB Garamond","Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,"Amiri","Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;fill:#6a5742}
+.theme-heirloom .g-body{fill:none}
+.theme-heirloom .g-rule{stroke:#2a2017;stroke-width:.5}
+
+</style>
+</head>
+<body>
+<div class="vp" id="vp"><div class="stage" id="stage"><svg xmlns="http://www.w3.org/2000/svg" class="ft theme-heirloom layout-pedigree" viewBox="0 0 420 594" width="420mm" height="594mm" role="img" aria-labelledby="ft0-t" data-min-pt="4.9" data-scale="0.72" data-shown="39" data-layout="pedigree" data-orientation="portrait">
+<title id="ft0-t">عائلة المصري</title>
+<defs></defs>
+<rect class="paper" width="420" height="594"/>
+<g class="frame">
+<rect class="rule heavy" x="12" y="12" width="396" height="570" style="stroke-width:1.1px"/>
+<rect class="rule" x="15.4" y="15.4" width="389.2" height="563.2" style="stroke-width:0.36px"/>
+<rect class="rule" x="21.4" y="21.4" width="377.2" height="551.2" style="stroke-width:0.36px"/>
+<path class="wave" d="M27.4 18.4q2.2 1.6 4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 M27.4 575.6q2.2 1.6 4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 M18.4 27.4q1.6 2.19 0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 M401.6 27.4q1.6 2.19 0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 M27.4 18.4q2.2 -1.6 4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 M27.4 575.6q2.2 -1.6 4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 t4.4 0 M18.4 27.4q-1.6 2.19 0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 M401.6 27.4q-1.6 2.19 0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38 t0 4.38" style="stroke-width:0.32px"/>
+<path class="gem" d="M210 14.6L213.8 18.4L210 22.2L206.2 18.4Z"/><path class="gem" d="M210 571.8L213.8 575.6L210 579.4L206.2 575.6Z"/><path class="gem" d="M18.4 293.2L22.2 297L18.4 300.8L14.6 297Z"/><path class="gem" d="M401.6 293.2L405.4 297L401.6 300.8L397.8 297Z"/>
+<g class="rosette"><circle cx="18.4" cy="18.4" r="8.6"/><circle cx="18.4" cy="18.4" r="6.8" class="thin"/><path d="M21.4 18.4L24.8 18.4M21 19.9L23.94 21.6M19.9 21L21.6 23.94M18.4 21.4L18.4 24.8M16.9 21L15.2 23.94M15.8 19.9L12.86 21.6M15.4 18.4L12 18.4M15.8 16.9L12.86 15.2M16.9 15.8L15.2 12.86M18.4 15.4L18.4 12M19.9 15.8L21.6 12.86M21 16.9L23.94 15.2" class="thin"/><circle cx="18.4" cy="18.4" r="2.6" class="thin"/><circle cx="18.4" cy="18.4" r="1.1" class="dot"/></g><g class="rosette"><circle cx="401.6" cy="18.4" r="8.6"/><circle cx="401.6" cy="18.4" r="6.8" class="thin"/><path d="M404.6 18.4L408 18.4M404.2 19.9L407.14 21.6M403.1 21L404.8 23.94M401.6 21.4L401.6 24.8M400.1 21L398.4 23.94M399 19.9L396.06 21.6M398.6 18.4L395.2 18.4M399 16.9L396.06 15.2M400.1 15.8L398.4 12.86M401.6 15.4L401.6 12M403.1 15.8L404.8 12.86M404.2 16.9L407.14 15.2" class="thin"/><circle cx="401.6" cy="18.4" r="2.6" class="thin"/><circle cx="401.6" cy="18.4" r="1.1" class="dot"/></g><g class="rosette"><circle cx="18.4" cy="575.6" r="8.6"/><circle cx="18.4" cy="575.6" r="6.8" class="thin"/><path d="M21.4 575.6L24.8 575.6M21 577.1L23.94 578.8M19.9 578.2L21.6 581.14M18.4 578.6L18.4 582M16.9 578.2L15.2 581.14M15.8 577.1L12.86 578.8M15.4 575.6L12 575.6M15.8 574.1L12.86 572.4M16.9 573L15.2 570.06M18.4 572.6L18.4 569.2M19.9 573L21.6 570.06M21 574.1L23.94 572.4" class="thin"/><circle cx="18.4" cy="575.6" r="2.6" class="thin"/><circle cx="18.4" cy="575.6" r="1.1" class="dot"/></g><g class="rosette"><circle cx="401.6" cy="575.6" r="8.6"/><circle cx="401.6" cy="575.6" r="6.8" class="thin"/><path d="M404.6 575.6L408 575.6M404.2 577.1L407.14 578.8M403.1 578.2L404.8 581.14M401.6 578.6L401.6 582M400.1 578.2L398.4 581.14M399 577.1L396.06 578.8M398.6 575.6L395.2 575.6M399 574.1L396.06 572.4M400.1 573L398.4 570.06M401.6 572.6L401.6 569.2M403.1 573L404.8 570.06M404.2 574.1L407.14 572.4" class="thin"/><circle cx="401.6" cy="575.6" r="2.6" class="thin"/><circle cx="401.6" cy="575.6" r="1.1" class="dot"/></g>
+<g class="flourish"><path d="M142 74.32H201M219 74.32H278"/><path class="gem" d="M210 71.12L213.2 74.32L210 77.52L206.8 74.32Z"/></g>
+</g>
+<g class="head"><text x="210" y="51.66" class="t-title" font-size="19.2" text-anchor="middle" direction="rtl">عائلة المصري</text><text x="210" y="67.59" class="t-sub" font-size="7.8" text-anchor="middle" direction="rtl">أسلاف ليلى المصري · 6 أجيال</text></g>
+<g class="chart" transform="translate(49.41 80.32) scale(0.72)">
+<path class="edge e-child lv-1" d="M390 320 L380 320 L380 160 L370 160"/>
+<path class="edge e-child lv-1" d="M390 320 L380 320 L380 480 L370 480"/>
+<path class="edge e-child lv-2" d="M312 160 L302 160 L302 80 L292 80"/>
+<path class="edge e-child lv-2" d="M312 160 L302 160 L302 240 L292 240"/>
+<path class="edge e-child lv-2" d="M312 480 L302 480 L302 400 L292 400"/>
+<path class="edge e-child lv-2" d="M312 480 L302 480 L302 560 L292 560"/>
+<path class="edge e-child lv-3" d="M234 80 L224 80 L224 40 L214 40"/>
+<path class="edge e-child lv-3" d="M234 80 L224 80 L224 120 L214 120"/>
+<path class="edge e-child lv-3" d="M234 240 L224 240 L224 200 L214 200"/>
+<path class="edge e-child lv-3" d="M234 240 L224 240 L224 280 L214 280"/>
+<path class="edge e-child lv-3" d="M234 400 L224 400 L224 360 L214 360"/>
+<path class="edge e-child lv-3" d="M234 400 L224 400 L224 440 L214 440"/>
+<path class="edge e-child lv-3" d="M234 560 L224 560 L224 520 L214 520"/>
+<path class="edge e-child lv-3" d="M234 560 L224 560 L224 600 L214 600"/>
+<path class="edge e-child lv-4" d="M156 40 L146 40 L146 20 L136 20"/>
+<path class="edge e-child lv-4" d="M156 40 L146 40 L146 60 L136 60"/>
+<path class="edge e-child lv-4" d="M156 120 L146 120 L146 100 L136 100"/>
+<path class="edge e-child lv-4" d="M156 120 L146 120 L146 140 L136 140"/>
+<path class="edge e-child lv-4" d="M156 200 L146 200 L146 180 L136 180"/>
+<path class="edge e-child lv-4" d="M156 200 L146 200 L146 220 L136 220"/>
+<path class="edge e-child lv-4" d="M156 280 L146 280 L146 260 L136 260"/>
+<path class="edge e-child lv-4" d="M156 280 L146 280 L146 300 L136 300"/>
+<path class="edge e-child lv-4" d="M156 440 L146 440 L146 420 L136 420"/>
+<path class="edge e-child lv-4" d="M156 440 L146 440 L146 460 L136 460"/>
+<path class="edge e-child lv-4" d="M156 520 L146 520 L146 500 L136 500"/>
+<path class="edge e-child lv-4" d="M156 520 L146 520 L146 540 L136 540"/>
+<path class="edge e-child lv-4" d="M156 600 L146 600 L146 580 L136 580"/>
+<path class="edge e-child lv-4" d="M156 600 L146 600 L146 620 L136 620"/>
+<path class="edge e-child lv-5" d="M78 20 L68 20 L68 10 L58 10"/>
+<path class="edge e-child lv-5" d="M78 20 L68 20 L68 30 L58 30"/>
+<path class="edge e-child lv-5" d="M78 140 L68 140 L68 130 L58 130"/>
+<path class="edge e-child lv-5" d="M78 140 L68 140 L68 150 L58 150"/>
+<path class="edge e-child lv-5" d="M78 260 L68 260 L68 250 L58 250"/>
+<path class="edge e-child lv-5" d="M78 260 L68 260 L68 270 L58 270"/>
+<path class="edge e-child lv-5" d="M78 500 L68 500 L68 490 L58 490"/>
+<path class="edge e-child lv-5" d="M78 500 L68 500 L68 510 L58 510"/>
+<path class="edge e-child lv-5" d="M78 620 L68 620 L68 610 L58 610"/>
+<path class="edge e-child lv-5" d="M78 620 L68 620 L68 630 L58 630"/>
+<text x="378.4" y="318.8" class="mlabel" font-size="2.4" text-anchor="end">1994</text>
+<text x="300.4" y="158.8" class="mlabel" font-size="2.4" text-anchor="end">1965</text>
+<text x="222.4" y="78.8" class="mlabel" font-size="2.4" text-anchor="end">1938</text>
+<text x="144.4" y="38.8" class="mlabel" font-size="2.4" text-anchor="end">1911</text>
+<text x="66.4" y="18.8" class="mlabel" font-size="2.4" text-anchor="end">1884</text>
+<text x="144.4" y="118.8" class="mlabel" font-size="2.4" text-anchor="end">1913</text>
+<text x="66.4" y="138.8" class="mlabel" font-size="2.4" text-anchor="end">1890</text>
+<text x="222.4" y="238.8" class="mlabel" font-size="2.4" text-anchor="end">1940</text>
+<text x="144.4" y="198.8" class="mlabel" font-size="2.4" text-anchor="end">1917</text>
+<text x="144.4" y="278.8" class="mlabel" font-size="2.4" text-anchor="end">1917</text>
+<text x="66.4" y="258.8" class="mlabel" font-size="2.4" text-anchor="end">1889</text>
+<text x="300.4" y="478.8" class="mlabel" font-size="2.4" text-anchor="end">1967</text>
+<text x="222.4" y="398.8" class="mlabel" font-size="2.4" text-anchor="end">1944</text>
+<text x="144.4" y="438.8" class="mlabel" font-size="2.4" text-anchor="end">1916</text>
+<text x="222.4" y="558.8" class="mlabel" font-size="2.4" text-anchor="end">1944</text>
+<text x="144.4" y="518.8" class="mlabel" font-size="2.4" text-anchor="end">1916</text>
+<text x="66.4" y="498.8" class="mlabel" font-size="2.4" text-anchor="end">1889</text>
+<text x="144.4" y="598.8" class="mlabel" font-size="2.4" text-anchor="end">1920</text>
+<text x="66.4" y="618.8" class="mlabel" font-size="2.4" text-anchor="end">1890</text>
+<g class="person role-person sex-f gen-1" data-box="390,311.5,58,17" data-id="p1" data-name="ليلى المصري"><rect class="box" x="390" y="311.5" width="58" height="17" rx=".5"/><rect class="box-in" x="390.9" y="312.4" width="56.2" height="15.2" rx=".2"/><text x="419" y="318.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">ليلى المصري</text><text x="419" y="323.06" class="t-life" font-size="2.8" text-anchor="middle" direction="rtl">وُلد 1996</text></g>
+<g class="person role-person sex-m gen-2" data-box="312,151.5,58,17" data-id="p2" data-name="كريم المصري"><rect class="box" x="312" y="151.5" width="58" height="17" rx=".5"/><rect class="box-in" x="312.9" y="152.4" width="56.2" height="15.2" rx=".2"/><text x="341" y="158.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">كريم المصري</text><text x="341" y="163.06" class="t-life" font-size="2.8" text-anchor="middle" direction="rtl">وُلد 1967</text></g>
+<g class="person role-person sex-m gen-3" data-box="234,71.5,58,17" data-id="p4" data-name="هاني المصري"><rect class="box" x="234" y="71.5" width="58" height="17" rx=".5"/><rect class="box-in" x="234.9" y="72.4" width="56.2" height="15.2" rx=".2"/><text x="263" y="78.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">هاني المصري</text><text x="263" y="83.06" class="t-life" font-size="2.8" text-anchor="middle">1940–2019</text></g>
+<g class="person role-person sex-m gen-4" data-box="156,31.5,58,17" data-id="p6" data-name="وليد المصري"><rect class="box" x="156" y="31.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="32.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="38.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">وليد المصري</text><text x="185" y="43.06" class="t-life" font-size="2.8" text-anchor="middle">1913–1971</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,11.5,58,17" data-id="p8" data-name="فادي المصري"><rect class="box" x="78" y="11.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="12.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="18.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">فادي المصري</text><text x="107" y="23.06" class="t-life" font-size="2.8" text-anchor="middle">1886–1951</text></g>
+<g class="person role-person sex-m gen-6" data-box="0,1.5,58,17" data-id="p10" data-name="إبراهيم المصري"><rect class="box" x="0" y="1.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="2.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="8.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">إبراهيم المصري</text><text x="29" y="13.06" class="t-life" font-size="2.8" text-anchor="middle">1859–1931</text></g>
+<g class="person role-person sex-f gen-6" data-box="0,21.5,58,17" data-id="p11" data-name="سناء السكندري"><rect class="box" x="0" y="21.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="22.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="28.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">سناء السكندري</text><text x="29" y="33.06" class="t-life" font-size="2.8" text-anchor="middle">1861–1938</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,51.5,58,17" data-id="p9" data-name="نادية الحلبي"><rect class="box" x="78" y="51.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="52.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="58.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">نادية الحلبي</text><text x="107" y="63.06" class="t-life" font-size="2.8" text-anchor="middle">1888–1958</text></g>
+<g class="person role-person sex-f gen-4" data-box="156,111.5,58,17" data-id="p7" data-name="سلمى السكندري"><rect class="box" x="156" y="111.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="112.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="118.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">سلمى السكندري</text><text x="185" y="123.06" class="t-life" font-size="2.8" text-anchor="middle">1915–1978</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,91.5,58,17" data-id="p12" data-name="جمال السكندري"><rect class="box" x="78" y="91.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="92.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="98.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">جمال السكندري</text><text x="107" y="103.06" class="t-life" font-size="2.8" text-anchor="middle">1892–1967</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,131.5,58,17" data-id="p13" data-name="عائشة التونسي"><rect class="box" x="78" y="131.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="132.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="138.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">عائشة التونسي</text><text x="107" y="143.06" class="t-life" font-size="2.8" text-anchor="middle">1892–1972</text></g>
+<g class="person role-person sex-m gen-6" data-box="0,121.5,58,17" data-id="p14" data-name="عمر التونسي"><rect class="box" x="0" y="121.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="122.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="128.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">عمر التونسي</text><text x="29" y="133.06" class="t-life" font-size="2.8" text-anchor="middle">1864–1938</text></g>
+<g class="person role-person sex-f gen-6" data-box="0,141.5,58,17" data-id="p15" data-name="سلمى الفاسي"><rect class="box" x="0" y="141.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="142.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="148.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">سلمى الفاسي</text><text x="29" y="153.06" class="t-life" font-size="2.8" text-anchor="middle">1868–1947</text></g>
+<g class="person role-person sex-f gen-3" data-box="234,231.5,58,17" data-id="p5" data-name="دلال الحلبي"><rect class="box" x="234" y="231.5" width="58" height="17" rx=".5"/><rect class="box-in" x="234.9" y="232.4" width="56.2" height="15.2" rx=".2"/><text x="263" y="238.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">دلال الحلبي</text><text x="263" y="243.06" class="t-life" font-size="2.8" text-anchor="middle">1942–2026</text></g>
+<g class="person role-person sex-m gen-4" data-box="156,191.5,58,17" data-id="p16" data-name="رامي الحلبي"><rect class="box" x="156" y="191.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="192.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="198.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">رامي الحلبي</text><text x="185" y="203.06" class="t-life" font-size="2.8" text-anchor="middle">1919–1987</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,171.5,58,17" data-id="p18" data-name="حسن الحلبي"><rect class="box" x="78" y="171.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="172.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="178.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">حسن الحلبي</text><text x="107" y="183.06" class="t-life" font-size="2.8" text-anchor="middle">1889–1974</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,211.5,58,17" data-id="p19" data-name="مريم القاسمي"><rect class="box" x="78" y="211.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="212.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="218.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">مريم القاسمي</text><text x="107" y="223.06" class="t-life" font-size="2.8" text-anchor="middle">1891–1953</text></g>
+<g class="person role-person sex-f gen-4" data-box="156,271.5,58,17" data-id="p17" data-name="منى الحمصي"><rect class="box" x="156" y="271.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="272.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="278.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">منى الحمصي</text><text x="185" y="283.06" class="t-life" font-size="2.8" text-anchor="middle">1919–1992</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,251.5,58,17" data-id="p20" data-name="إبراهيم الحمصي"><rect class="box" x="78" y="251.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="252.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="258.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">إبراهيم الحمصي</text><text x="107" y="263.06" class="t-life" font-size="2.8" text-anchor="middle">1891–1958</text></g>
+<g class="person role-person sex-m gen-6" data-box="0,241.5,58,17" data-id="p22" data-name="طارق الحمصي"><rect class="box" x="0" y="241.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="242.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="248.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">طارق الحمصي</text><text x="29" y="253.06" class="t-life" font-size="2.8" text-anchor="middle">1864–1940</text></g>
+<g class="person role-person sex-f gen-6" data-box="0,261.5,58,17" data-id="p23" data-name="فاطمة التونسي"><rect class="box" x="0" y="261.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="262.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="268.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">فاطمة التونسي</text><text x="29" y="273.06" class="t-life" font-size="2.8" text-anchor="middle">1866–1947</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,291.5,58,17" data-id="p21" data-name="دلال الشامي"><rect class="box" x="78" y="291.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="292.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="298.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">دلال الشامي</text><text x="107" y="303.06" class="t-life" font-size="2.8" text-anchor="middle">1895–1967</text></g>
+<g class="person role-person sex-f gen-2" data-box="312,471.5,58,17" data-id="p3" data-name="فاطمة السكندري"><rect class="box" x="312" y="471.5" width="58" height="17" rx=".5"/><rect class="box-in" x="312.9" y="472.4" width="56.2" height="15.2" rx=".2"/><text x="341" y="478.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">فاطمة السكندري</text><text x="341" y="483.06" class="t-life" font-size="2.8" text-anchor="middle" direction="rtl">وُلد 1969</text></g>
+<g class="person role-person sex-m gen-3" data-box="234,391.5,58,17" data-id="p24" data-name="ماجد السكندري"><rect class="box" x="234" y="391.5" width="58" height="17" rx=".5"/><rect class="box-in" x="234.9" y="392.4" width="56.2" height="15.2" rx=".2"/><text x="263" y="398.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">ماجد السكندري</text><text x="263" y="403.06" class="t-life" font-size="2.8" text-anchor="middle">1946–2007</text></g>
+<g class="person role-person sex-m gen-4" data-box="156,351.5,58,17" data-id="p26" data-name="زياد السكندري"><rect class="box" x="156" y="351.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="352.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="358.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">زياد السكندري</text><text x="185" y="363.06" class="t-life" font-size="2.8" text-anchor="middle">1916–1994</text></g>
+<g class="person role-person sex-f gen-4" data-box="156,431.5,58,17" data-id="p27" data-name="سوسن العمّاني"><rect class="box" x="156" y="431.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="432.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="438.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">سوسن العمّاني</text><text x="185" y="443.06" class="t-life" font-size="2.8" text-anchor="middle">1918–2001</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,411.5,58,17" data-id="p28" data-name="خالد العمّاني"><rect class="box" x="78" y="411.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="412.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="418.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">خالد العمّاني</text><text x="107" y="423.06" class="t-life" font-size="2.8" text-anchor="middle">1889–1948</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,451.5,58,17" data-id="p29" data-name="أمل السكندري"><rect class="box" x="78" y="451.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="452.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="458.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">أمل السكندري</text><text x="107" y="463.06" class="t-life" font-size="2.8" text-anchor="middle">1889–1953</text></g>
+<g class="person role-person sex-f gen-3" data-box="234,551.5,58,17" data-id="p25" data-name="وفاء التونسي"><rect class="box" x="234" y="551.5" width="58" height="17" rx=".5"/><rect class="box-in" x="234.9" y="552.4" width="56.2" height="15.2" rx=".2"/><text x="263" y="558.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">وفاء التونسي</text><text x="263" y="563.06" class="t-life" font-size="2.8" text-anchor="middle">1946–2012</text></g>
+<g class="person role-person sex-m gen-4" data-box="156,511.5,58,17" data-id="p30" data-name="فادي التونسي"><rect class="box" x="156" y="511.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="512.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="518.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">فادي التونسي</text><text x="185" y="523.06" class="t-life" font-size="2.8" text-anchor="middle">1918–1978</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,491.5,58,17" data-id="p32" data-name="عمر التونسي"><rect class="box" x="78" y="491.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="492.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="498.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">عمر التونسي</text><text x="107" y="503.06" class="t-life" font-size="2.8" text-anchor="middle">1891–1960</text></g>
+<g class="person role-person sex-m gen-6" data-box="0,481.5,58,17" data-id="p34" data-name="زياد التونسي"><rect class="box" x="0" y="481.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="482.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="488.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">زياد التونسي</text><text x="29" y="493.06" class="t-life" font-size="2.8" text-anchor="middle">1860–1940</text></g>
+<g class="person role-person sex-f gen-6" data-box="0,501.5,58,17" data-id="p35" data-name="منى العمّاني"><rect class="box" x="0" y="501.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="502.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="508.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">منى العمّاني</text><text x="29" y="513.06" class="t-life" font-size="2.8" text-anchor="middle">1862–1947</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,531.5,58,17" data-id="p33" data-name="هدى الحمصي"><rect class="box" x="78" y="531.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="532.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="538.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">هدى الحمصي</text><text x="107" y="543.06" class="t-life" font-size="2.8" text-anchor="middle">1893–1967</text></g>
+<g class="person role-person sex-f gen-4" data-box="156,591.5,58,17" data-id="p31" data-name="فاطمة الفاسي"><rect class="box" x="156" y="591.5" width="58" height="17" rx=".5"/><rect class="box-in" x="156.9" y="592.4" width="56.2" height="15.2" rx=".2"/><text x="185" y="598.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">فاطمة الفاسي</text><text x="185" y="603.06" class="t-life" font-size="2.8" text-anchor="middle">1922–1987</text></g>
+<g class="person role-person sex-m gen-5" data-box="78,571.5,58,17" data-id="p36" data-name="كريم الفاسي"><rect class="box" x="78" y="571.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="572.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="578.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">كريم الفاسي</text><text x="107" y="583.06" class="t-life" font-size="2.8" text-anchor="middle">1888–1967</text></g>
+<g class="person role-person sex-f gen-5" data-box="78,611.5,58,17" data-id="p37" data-name="رنا العمّاني"><rect class="box" x="78" y="611.5" width="58" height="17" rx=".5"/><rect class="box-in" x="78.9" y="612.4" width="56.2" height="15.2" rx=".2"/><text x="107" y="618.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">رنا العمّاني</text><text x="107" y="623.06" class="t-life" font-size="2.8" text-anchor="middle">1892–1976</text></g>
+<g class="person role-person sex-m gen-6" data-box="0,601.5,58,17" data-id="p38" data-name="حسن العمّاني"><rect class="box" x="0" y="601.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="602.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="608.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">حسن العمّاني</text><text x="29" y="613.06" class="t-life" font-size="2.8" text-anchor="middle">1860–1942</text></g>
+<g class="person role-person sex-f gen-6" data-box="0,621.5,58,17" data-id="p39" data-name="زينب الحلبي"><rect class="box" x="0" y="621.5" width="58" height="17" rx=".5"/><rect class="box-in" x="0.9" y="622.4" width="56.2" height="15.2" rx=".2"/><text x="29" y="628.86" class="t-name" font-size="3.55" text-anchor="middle" direction="rtl">زينب الحلبي</text><text x="29" y="633.06" class="t-life" font-size="2.8" text-anchor="middle">1864–1923</text></g>
+</g>
+<g class="foot"><text x="210" y="560" class="t-foot" font-size="6.6" text-anchor="middle" direction="rtl">شجرة متخيّلة للمثال</text></g>
+</svg></div></div>
+<div class="ui" role="toolbar" aria-label="Chart controls"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><button type="button" data-act="out" aria-label="Zoom out">&minus;</button><button type="button" data-act="fit" aria-label="Fit chart to window">Fit</button><button type="button" data-act="in" aria-label="Zoom in">+</button></div>
+<script>(function(){
+var vp=document.getElementById('vp'),st=document.getElementById('stage'),q=document.getElementById('q');
+var s=1,x=0,y=0,lo=0.1,hi=10,pts={},last=null;
+function apply(){st.style.transform='translate('+x+'px,'+y+'px) scale('+s+')';}
+function fit(){var r=vp.getBoundingClientRect(),w=st.offsetWidth,h=st.offsetHeight;s=Math.min(r.width/w,r.height/h)*0.96;lo=s*0.5;hi=Math.max(8,s*12);x=(r.width-w*s)/2;y=(r.height-h*s)/2;apply();}
+function zoomAt(cx,cy,f){var n=Math.min(hi,Math.max(lo,s*f));f=n/s;x=cx-(cx-x)*f;y=cy-(cy-y)*f;s=n;apply();}
+function centre(f){var r=vp.getBoundingClientRect();zoomAt(r.width/2,r.height/2,f);}
+vp.addEventListener('wheel',function(e){e.preventDefault();var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.ctrlKey?0.01:0.0016)));},{passive:false});
+vp.addEventListener('pointerdown',function(e){if(e.target.closest('.ui'))return;vp.setPointerCapture(e.pointerId);pts[e.pointerId]={x:e.clientX,y:e.clientY};vp.classList.add('drag');last=null;});
+vp.addEventListener('pointermove',function(e){var p=pts[e.pointerId];if(!p)return;var ids=Object.keys(pts);
+if(ids.length===1){x+=e.clientX-p.x;y+=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;apply();}
+else if(ids.length===2){var o=pts[ids[0]===String(e.pointerId)?ids[1]:ids[0]];var d0=Math.hypot(p.x-o.x,p.y-o.y);p.x=e.clientX;p.y=e.clientY;var d1=Math.hypot(p.x-o.x,p.y-o.y);if(d0>0){var r=vp.getBoundingClientRect();zoomAt((p.x+o.x)/2-r.left,(p.y+o.y)/2-r.top,d1/d0);}}});
+function up(e){delete pts[e.pointerId];if(!Object.keys(pts).length)vp.classList.remove('drag');}
+vp.addEventListener('pointerup',up);vp.addEventListener('pointercancel',up);
+vp.addEventListener('dblclick',function(e){var r=vp.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,2);});
+document.querySelector('.ui').addEventListener('click',function(e){var a=e.target.getAttribute('data-act');if(a==='in')centre(1.4);else if(a==='out')centre(1/1.4);else if(a==='fit')fit();});
+addEventListener('keydown',function(e){if(e.target===q)return;var k=e.key;if(k==='+'||k==='=')centre(1.25);else if(k==='-')centre(0.8);else if(k==='0')fit();else if(k==='ArrowLeft')x+=60,apply();else if(k==='ArrowRight')x-=60,apply();else if(k==='ArrowUp')y+=60,apply();else if(k==='ArrowDown')y-=60,apply();});
+q.addEventListener('input',function(){var t=q.value.trim().toLowerCase(),hits=[];[].forEach.call(st.querySelectorAll('.hit'),function(n){n.classList.remove('hit');});
+if(!t)return;[].forEach.call(st.querySelectorAll('[data-name]'),function(n){if(n.getAttribute('data-name').toLowerCase().indexOf(t)>-1){n.classList.add('hit');hits.push(n);}});
+if(!hits.length)return;var a=hits[0].getBoundingClientRect(),b=st.getBoundingClientRect(),v=vp.getBoundingClientRect();var px=(a.left+a.width/2-b.left)/s,py=(a.top+a.height/2-b.top)/s;s=Math.min(hi,Math.max(s,lo*4));x=v.width/2-px*s;y=v.height/2-py*s;apply();});
+addEventListener('resize',fit);fit();
+})();</script>
+</body>
+</html>
